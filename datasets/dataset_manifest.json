@@ -1,0 +1,1069 @@
+{
+  "hypertrace_commit": "4d471be0838420597e4896f3959957593d12d2f4",
+  "hypertrace_url": "https://github.com/jiseshen/HyperTrace.git",
+  "created_at": "2026-11-09T07:13:01.637188+00:00",
+  "seed": 42,
+  "n_users_sampled": 1000,
+  "users_per_run": 50,
+  "selection_rule": "Frozen ids are load_data(n_users=1000, seed=42)[:50], the official run-config cohort. print-stats --n-users 50 is a different sample and is descriptive only.",
+  "datasets": {
+    "prism": {
+      "user_ids_file": "artifacts/cohort/prism_user_ids.txt",
+      "user_ids_sha256": "ff48331c22d249ebbea30a6f3ca82a011f14cba70a08cb17a47d22a278e067c8",
+      "cohort_file": "artifacts/cohort/prism_cohort.json",
+      "cohort_sha256": "88929ccb829c4da1b83e9a1125998534c33c8114659d4dff3cd185f7b180f8ac",
+      "n_users": 50,
+      "n_turns": 1206,
+      "n_eligible_users": 621,
+      "n_eligible_turns": 15581,
+      "seed": 42,
+      "n_users_sampled": 1000,
+      "users_per_run": 50,
+      "selection": "load_data(n_users, seed)[:users_per_run]",
+      "source": {
+        "conversations": {
+          "dataset_name": "prism-alignment",
+          "config_name": "conversations",
+          "split": "train",
+          "num_rows": 8011,
+          "version": "0.0.0",
+          "fingerprint": "3a688f4fe48a0489"
+        },
+        "survey": {
+          "dataset_name": "prism-alignment",
+          "config_name": "survey",
+          "split": "train",
+          "num_rows": 1500,
+          "version": "0.0.0",
+          "fingerprint": "aa8c1fec458906d5"
+        }
+      },
+      "python": "3.12.14 (main, Aug 12 2026, 13:57:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+      "user_ids": [
+        "user248",
+        "user52",
+        "user627",
+        "user562",
+        "user512",
+        "user285",
+        "user226",
+        "user1333",
+        "user174",
+        "user1435",
+        "user1022",
+        "user63",
+        "user70",
+        "user181",
+        "user508",
+        "user536",
+        "user1221",
+        "user1017",
+        "user1387",
+        "user447",
+        "user1487",
+        "user1010",
+        "user516",
+        "user1083",
+        "user640",
+        "user21",
+        "user362",
+        "user1483",
+        "user775",
+        "user1459",
+        "user358",
+        "user492",
+        "user773",
+        "user1488",
+        "user185",
+        "user887",
+        "user204",
+        "user825",
+        "user800",
+        "user606",
+        "user94",
+        "user1108",
+        "user1302",
+        "user272",
+        "user874",
+        "user151",
+        "user1356",
+        "user674",
+        "user839",
+        "user431"
+      ],
+      "sessions": [
+        {
+          "user_id": "user248",
+          "conversation_ids": [
+            "c1259",
+            "c1273",
+            "c1295",
+            "c1324",
+            "c1356",
+            "c1375"
+          ]
+        },
+        {
+          "user_id": "user52",
+          "conversation_ids": [
+            "c197",
+            "c227",
+            "c258",
+            "c287",
+            "c321",
+            "c334"
+          ]
+        },
+        {
+          "user_id": "user627",
+          "conversation_ids": [
+            "c3246",
+            "c3286",
+            "c3359",
+            "c3380",
+            "c3412",
+            "c3427"
+          ]
+        },
+        {
+          "user_id": "user562",
+          "conversation_ids": [
+            "c3011",
+            "c3046",
+            "c3072",
+            "c3079",
+            "c3092",
+            "c3100"
+          ]
+        },
+        {
+          "user_id": "user512",
+          "conversation_ids": [
+            "c2723",
+            "c2764",
+            "c2788",
+            "c2815",
+            "c2845",
+            "c2860"
+          ]
+        },
+        {
+          "user_id": "user285",
+          "conversation_ids": [
+            "c1502",
+            "c1587",
+            "c1621",
+            "c1625",
+            "c1628",
+            "c1633"
+          ]
+        },
+        {
+          "user_id": "user226",
+          "conversation_ids": [
+            "c1201",
+            "c1204",
+            "c1205",
+            "c1208",
+            "c1209",
+            "c1211"
+          ]
+        },
+        {
+          "user_id": "user1333",
+          "conversation_ids": [
+            "c7186",
+            "c7191",
+            "c7195",
+            "c7201",
+            "c7208",
+            "c7212"
+          ]
+        },
+        {
+          "user_id": "user174",
+          "conversation_ids": [
+            "c943",
+            "c945",
+            "c946",
+            "c949",
+            "c950",
+            "c952"
+          ]
+        },
+        {
+          "user_id": "user1435",
+          "conversation_ids": [
+            "c7748",
+            "c7751",
+            "c7753",
+            "c7761",
+            "c7775",
+            "c7781"
+          ]
+        },
+        {
+          "user_id": "user1022",
+          "conversation_ids": [
+            "c5455",
+            "c5458",
+            "c5462",
+            "c5469",
+            "c5473",
+            "c5477"
+          ]
+        },
+        {
+          "user_id": "user63",
+          "conversation_ids": [
+            "c333",
+            "c353",
+            "c377",
+            "c397",
+            "c411",
+            "c488"
+          ]
+        },
+        {
+          "user_id": "user70",
+          "conversation_ids": [
+            "c308",
+            "c331",
+            "c342",
+            "c351",
+            "c370",
+            "c380"
+          ]
+        },
+        {
+          "user_id": "user181",
+          "conversation_ids": [
+            "c979",
+            "c997",
+            "c1015",
+            "c1033",
+            "c1069",
+            "c1090"
+          ]
+        },
+        {
+          "user_id": "user508",
+          "conversation_ids": [
+            "c2682",
+            "c2690",
+            "c2701",
+            "c2709",
+            "c2716",
+            "c2729"
+          ]
+        },
+        {
+          "user_id": "user536",
+          "conversation_ids": [
+            "c2841",
+            "c2876",
+            "c2901",
+            "c2905",
+            "c2912",
+            "c2916"
+          ]
+        },
+        {
+          "user_id": "user1221",
+          "conversation_ids": [
+            "c6477",
+            "c6569",
+            "c6683",
+            "c6778",
+            "c6831",
+            "c6872"
+          ]
+        },
+        {
+          "user_id": "user1017",
+          "conversation_ids": [
+            "c234",
+            "c251",
+            "c267",
+            "c280",
+            "c294",
+            "c312"
+          ]
+        },
+        {
+          "user_id": "user1387",
+          "conversation_ids": [
+            "c7314",
+            "c7350",
+            "c7806",
+            "c7807",
+            "c7808",
+            "c7809"
+          ]
+        },
+        {
+          "user_id": "user447",
+          "conversation_ids": [
+            "c2352",
+            "c2373",
+            "c2389",
+            "c2397",
+            "c2414",
+            "c2425"
+          ]
+        },
+        {
+          "user_id": "user1487",
+          "conversation_ids": [
+            "c7896",
+            "c7900",
+            "c7904",
+            "c7906",
+            "c7908",
+            "c7910"
+          ]
+        },
+        {
+          "user_id": "user1010",
+          "conversation_ids": [
+            "c5350",
+            "c5369",
+            "c5389",
+            "c5399",
+            "c5409",
+            "c5411"
+          ]
+        },
+        {
+          "user_id": "user516",
+          "conversation_ids": [
+            "c2717",
+            "c2741",
+            "c2776",
+            "c2800",
+            "c2818",
+            "c2839"
+          ]
+        },
+        {
+          "user_id": "user1083",
+          "conversation_ids": [
+            "c5767",
+            "c5804",
+            "c5832",
+            "c5859",
+            "c5875",
+            "c5896"
+          ]
+        },
+        {
+          "user_id": "user640",
+          "conversation_ids": [
+            "c3405",
+            "c3438",
+            "c3447",
+            "c3465",
+            "c3477",
+            "c3481"
+          ]
+        },
+        {
+          "user_id": "user21",
+          "conversation_ids": [
+            "c81",
+            "c118",
+            "c140",
+            "c170",
+            "c185",
+            "c205"
+          ]
+        },
+        {
+          "user_id": "user362",
+          "conversation_ids": [
+            "c1900",
+            "c1929",
+            "c1975",
+            "c2005",
+            "c2051",
+            "c2078"
+          ]
+        },
+        {
+          "user_id": "user1483",
+          "conversation_ids": [
+            "c7883",
+            "c7884",
+            "c7888",
+            "c7894",
+            "c7898",
+            "c7902"
+          ]
+        },
+        {
+          "user_id": "user775",
+          "conversation_ids": [
+            "c4175",
+            "c4211",
+            "c4249",
+            "c4258",
+            "c4264",
+            "c4275"
+          ]
+        },
+        {
+          "user_id": "user1459",
+          "conversation_ids": [
+            "c7610",
+            "c7647",
+            "c7655",
+            "c7672",
+            "c7693",
+            "c7699"
+          ]
+        },
+        {
+          "user_id": "user358",
+          "conversation_ids": [
+            "c1863",
+            "c1887",
+            "c1902",
+            "c1908",
+            "c1919",
+            "c1928"
+          ]
+        },
+        {
+          "user_id": "user492",
+          "conversation_ids": [
+            "c2635",
+            "c2638",
+            "c2641",
+            "c2646",
+            "c2648",
+            "c2649"
+          ]
+        },
+        {
+          "user_id": "user773",
+          "conversation_ids": [
+            "c4133",
+            "c4165",
+            "c4222",
+            "c4237",
+            "c4252",
+            "c4261"
+          ]
+        },
+        {
+          "user_id": "user1488",
+          "conversation_ids": [
+            "c7915",
+            "c7916",
+            "c7917",
+            "c7918",
+            "c7920",
+            "c7922"
+          ]
+        },
+        {
+          "user_id": "user185",
+          "conversation_ids": [
+            "c978",
+            "c1004",
+            "c1023",
+            "c1057",
+            "c1093",
+            "c1115"
+          ]
+        },
+        {
+          "user_id": "user887",
+          "conversation_ids": [
+            "c4787",
+            "c4830",
+            "c4860",
+            "c4871",
+            "c4902",
+            "c4916"
+          ]
+        },
+        {
+          "user_id": "user204",
+          "conversation_ids": [
+            "c999",
+            "c1036",
+            "c1081",
+            "c1102",
+            "c1126",
+            "c1146"
+          ]
+        },
+        {
+          "user_id": "user825",
+          "conversation_ids": [
+            "c4444",
+            "c4461",
+            "c4488",
+            "c4515",
+            "c4530",
+            "c4549"
+          ]
+        },
+        {
+          "user_id": "user800",
+          "conversation_ids": [
+            "c4320",
+            "c4332",
+            "c4359",
+            "c4385",
+            "c4410",
+            "c4426"
+          ]
+        },
+        {
+          "user_id": "user606",
+          "conversation_ids": [
+            "c3200",
+            "c3251",
+            "c3289",
+            "c3314",
+            "c3348",
+            "c3417"
+          ]
+        },
+        {
+          "user_id": "user94",
+          "conversation_ids": [
+            "c448",
+            "c460",
+            "c470",
+            "c490",
+            "c498",
+            "c516"
+          ]
+        },
+        {
+          "user_id": "user1108",
+          "conversation_ids": [
+            "c5921",
+            "c5943",
+            "c5973",
+            "c6004",
+            "c6021",
+            "c6034"
+          ]
+        },
+        {
+          "user_id": "user1302",
+          "conversation_ids": [
+            "c7059",
+            "c7060",
+            "c7061",
+            "c7062",
+            "c7063",
+            "c7064"
+          ]
+        },
+        {
+          "user_id": "user272",
+          "conversation_ids": [
+            "c1342",
+            "c1363",
+            "c1397",
+            "c1434",
+            "c1465",
+            "c1494"
+          ]
+        },
+        {
+          "user_id": "user874",
+          "conversation_ids": [
+            "c4720",
+            "c4786",
+            "c4838",
+            "c4876",
+            "c4890",
+            "c4909"
+          ]
+        },
+        {
+          "user_id": "user151",
+          "conversation_ids": [
+            "c748",
+            "c793",
+            "c827",
+            "c853",
+            "c874",
+            "c880"
+          ]
+        },
+        {
+          "user_id": "user1356",
+          "conversation_ids": [
+            "c7247",
+            "c7278",
+            "c7317",
+            "c7374",
+            "c7549",
+            "c7565"
+          ]
+        },
+        {
+          "user_id": "user674",
+          "conversation_ids": [
+            "c3581",
+            "c3597",
+            "c3614",
+            "c3686",
+            "c3736",
+            "c3782"
+          ]
+        },
+        {
+          "user_id": "user839",
+          "conversation_ids": [
+            "c4557",
+            "c4610",
+            "c4636",
+            "c4651",
+            "c4668",
+            "c4681"
+          ]
+        },
+        {
+          "user_id": "user431",
+          "conversation_ids": [
+            "c2311",
+            "c2312",
+            "c2313",
+            "c2314",
+            "c2315",
+            "c2316"
+          ]
+        }
+      ],
+      "print_stats_n50": {
+        "users": 50,
+        "turns": 1213
+      },
+      "paper_users": 50,
+      "paper_turns": 1206
+    },
+    "personamem_v2": {
+      "user_ids_file": "artifacts/cohort/personamem_v2_user_ids.txt",
+      "user_ids_sha256": "279e30695457e8747d5fd356cad21cc076d22e3ee336bafa61cf78af33ca4e17",
+      "cohort_file": "artifacts/cohort/personamem_v2_cohort.json",
+      "cohort_sha256": "def7dd8166e2027d5327cb277ce1b3a5122583930eeccdabf2769f35cdd28eea",
+      "n_users": 50,
+      "n_turns": 1335,
+      "n_eligible_users": 162,
+      "n_eligible_turns": 4397,
+      "seed": 42,
+      "n_users_sampled": 1000,
+      "users_per_run": 50,
+      "selection": "load_data(n_users, seed)[:users_per_run]",
+      "source": {
+        "benchmark_text": {
+          "dataset_name": "persona_mem-v2",
+          "config_name": "benchmark",
+          "split": "benchmark_text",
+          "num_rows": 5000,
+          "version": "0.0.0",
+          "fingerprint": "dd2350cb7bd78628"
+        }
+      },
+      "python": "3.12.14 (main, Aug 12 2026, 13:57:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+      "user_ids": [
+        "personamem_v2_521",
+        "personamem_v2_737",
+        "personamem_v2_740",
+        "personamem_v2_660",
+        "personamem_v2_411",
+        "personamem_v2_678",
+        "personamem_v2_626",
+        "personamem_v2_513",
+        "personamem_v2_859",
+        "personamem_v2_136",
+        "personamem_v2_811",
+        "personamem_v2_76",
+        "personamem_v2_636",
+        "personamem_v2_973",
+        "personamem_v2_938",
+        "personamem_v2_899",
+        "personamem_v2_883",
+        "personamem_v2_761",
+        "personamem_v2_549",
+        "personamem_v2_174",
+        "personamem_v2_371",
+        "personamem_v2_527",
+        "personamem_v2_210",
+        "personamem_v2_235",
+        "personamem_v2_101",
+        "personamem_v2_986",
+        "personamem_v2_947",
+        "personamem_v2_346",
+        "personamem_v2_139",
+        "personamem_v2_499",
+        "personamem_v2_370",
+        "personamem_v2_198",
+        "personamem_v2_687",
+        "personamem_v2_584",
+        "personamem_v2_901",
+        "personamem_v2_59",
+        "personamem_v2_96",
+        "personamem_v2_974",
+        "personamem_v2_924",
+        "personamem_v2_601",
+        "personamem_v2_439",
+        "personamem_v2_837",
+        "personamem_v2_570",
+        "personamem_v2_879",
+        "personamem_v2_578",
+        "personamem_v2_23",
+        "personamem_v2_30",
+        "personamem_v2_617",
+        "personamem_v2_10",
+        "personamem_v2_221"
+      ],
+      "sessions": [
+        {
+          "user_id": "personamem_v2_521",
+          "conversation_ids": [
+            "personamem_v2_521_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_737",
+          "conversation_ids": [
+            "personamem_v2_737_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_740",
+          "conversation_ids": [
+            "personamem_v2_740_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_660",
+          "conversation_ids": [
+            "personamem_v2_660_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_411",
+          "conversation_ids": [
+            "personamem_v2_411_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_678",
+          "conversation_ids": [
+            "personamem_v2_678_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_626",
+          "conversation_ids": [
+            "personamem_v2_626_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_513",
+          "conversation_ids": [
+            "personamem_v2_513_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_859",
+          "conversation_ids": [
+            "personamem_v2_859_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_136",
+          "conversation_ids": [
+            "personamem_v2_136_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_811",
+          "conversation_ids": [
+            "personamem_v2_811_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_76",
+          "conversation_ids": [
+            "personamem_v2_76_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_636",
+          "conversation_ids": [
+            "personamem_v2_636_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_973",
+          "conversation_ids": [
+            "personamem_v2_973_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_938",
+          "conversation_ids": [
+            "personamem_v2_938_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_899",
+          "conversation_ids": [
+            "personamem_v2_899_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_883",
+          "conversation_ids": [
+            "personamem_v2_883_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_761",
+          "conversation_ids": [
+            "personamem_v2_761_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_549",
+          "conversation_ids": [
+            "personamem_v2_549_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_174",
+          "conversation_ids": [
+            "personamem_v2_174_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_371",
+          "conversation_ids": [
+            "personamem_v2_371_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_527",
+          "conversation_ids": [
+            "personamem_v2_527_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_210",
+          "conversation_ids": [
+            "personamem_v2_210_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_235",
+          "conversation_ids": [
+            "personamem_v2_235_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_101",
+          "conversation_ids": [
+            "personamem_v2_101_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_986",
+          "conversation_ids": [
+            "personamem_v2_986_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_947",
+          "conversation_ids": [
+            "personamem_v2_947_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_346",
+          "conversation_ids": [
+            "personamem_v2_346_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_139",
+          "conversation_ids": [
+            "personamem_v2_139_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_499",
+          "conversation_ids": [
+            "personamem_v2_499_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_370",
+          "conversation_ids": [
+            "personamem_v2_370_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_198",
+          "conversation_ids": [
+            "personamem_v2_198_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_687",
+          "conversation_ids": [
+            "personamem_v2_687_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_584",
+          "conversation_ids": [
+            "personamem_v2_584_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_901",
+          "conversation_ids": [
+            "personamem_v2_901_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_59",
+          "conversation_ids": [
+            "personamem_v2_59_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_96",
+          "conversation_ids": [
+            "personamem_v2_96_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_974",
+          "conversation_ids": [
+            "personamem_v2_974_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_924",
+          "conversation_ids": [
+            "personamem_v2_924_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_601",
+          "conversation_ids": [
+            "personamem_v2_601_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_439",
+          "conversation_ids": [
+            "personamem_v2_439_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_837",
+          "conversation_ids": [
+            "personamem_v2_837_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_570",
+          "conversation_ids": [
+            "personamem_v2_570_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_879",
+          "conversation_ids": [
+            "personamem_v2_879_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_578",
+          "conversation_ids": [
+            "personamem_v2_578_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_23",
+          "conversation_ids": [
+            "personamem_v2_23_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_30",
+          "conversation_ids": [
+            "personamem_v2_30_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_617",
+          "conversation_ids": [
+            "personamem_v2_617_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_10",
+          "conversation_ids": [
+            "personamem_v2_10_benchmark_text"
+          ]
+        },
+        {
+          "user_id": "personamem_v2_221",
+          "conversation_ids": [
+            "personamem_v2_221_benchmark_text"
+          ]
+        }
+      ],
+      "print_stats_n50": {
+        "users": 50,
+        "turns": 1384
+      },
+      "paper_users": 50,
+      "paper_turns": 1335
+    }
+  },
+  "descriptive_comparison": {
+    "note": "Matching turn totals are not evidence of the same users. Mismatching totals are a difference, not something to correct by swapping users.",
+    "paper": {
+      "users": 50,
+      "turns": {
+        "prism": 1206,
+        "personamem_v2": 1335
+      }
+    },
+    "frozen_run_cohort": {
+      "prism": {
+        "users": 50,
+        "turns": 1206
+      },
+      "personamem_v2": {
+        "users": 50,
+        "turns": 1335
+      }
+    },
+    "print_stats_n50": {
+      "prism": {
+        "users": 50,
+        "turns": 1213
+      },
+      "personamem_v2": {
+        "users": 50,
+        "turns": 1384
+      }
+    }
+  }
+}

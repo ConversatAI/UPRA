@@ -1,0 +1,3390 @@
+{
+  "dataset": "prism",
+  "seed": 42,
+  "n_users_sampled": 1000,
+  "users_per_run": 50,
+  "selection": "load_data(n_users, seed)[:users_per_run]",
+  "hypertrace_commit": "4d471be0838420597e4896f3959957593d12d2f4",
+  "python": "3.12.14 (main, Aug 12 2026, 13:57:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "n_eligible_users": 621,
+  "n_eligible_turns": 15581,
+  "n_users": 50,
+  "n_turns": 1206,
+  "source": {
+    "conversations": {
+      "dataset_name": "prism-alignment",
+      "config_name": "conversations",
+      "split": "train",
+      "num_rows": 8011,
+      "version": "0.0.0",
+      "fingerprint": "3a688f4fe48a0489"
+    },
+    "survey": {
+      "dataset_name": "prism-alignment",
+      "config_name": "survey",
+      "split": "train",
+      "num_rows": 1500,
+      "version": "0.0.0",
+      "fingerprint": "aa8c1fec458906d5"
+    }
+  },
+  "users": [
+    {
+      "user_id": "user248",
+      "n_turns": 22,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c1259",
+          "n_turns": 4,
+          "turn_ids": [
+            "user248_c1259_0",
+            "user248_c1259_1",
+            "user248_c1259_2",
+            "user248_c1259_3"
+          ]
+        },
+        {
+          "conversation_id": "c1273",
+          "n_turns": 2,
+          "turn_ids": [
+            "user248_c1273_0",
+            "user248_c1273_1"
+          ]
+        },
+        {
+          "conversation_id": "c1295",
+          "n_turns": 3,
+          "turn_ids": [
+            "user248_c1295_0",
+            "user248_c1295_1",
+            "user248_c1295_2"
+          ]
+        },
+        {
+          "conversation_id": "c1324",
+          "n_turns": 5,
+          "turn_ids": [
+            "user248_c1324_0",
+            "user248_c1324_1",
+            "user248_c1324_2",
+            "user248_c1324_3",
+            "user248_c1324_4"
+          ]
+        },
+        {
+          "conversation_id": "c1356",
+          "n_turns": 4,
+          "turn_ids": [
+            "user248_c1356_0",
+            "user248_c1356_1",
+            "user248_c1356_2",
+            "user248_c1356_3"
+          ]
+        },
+        {
+          "conversation_id": "c1375",
+          "n_turns": 4,
+          "turn_ids": [
+            "user248_c1375_0",
+            "user248_c1375_1",
+            "user248_c1375_2",
+            "user248_c1375_3"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user52",
+      "n_turns": 26,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c197",
+          "n_turns": 5,
+          "turn_ids": [
+            "user52_c197_0",
+            "user52_c197_1",
+            "user52_c197_2",
+            "user52_c197_3",
+            "user52_c197_4"
+          ]
+        },
+        {
+          "conversation_id": "c227",
+          "n_turns": 4,
+          "turn_ids": [
+            "user52_c227_0",
+            "user52_c227_1",
+            "user52_c227_2",
+            "user52_c227_3"
+          ]
+        },
+        {
+          "conversation_id": "c258",
+          "n_turns": 4,
+          "turn_ids": [
+            "user52_c258_0",
+            "user52_c258_1",
+            "user52_c258_2",
+            "user52_c258_3"
+          ]
+        },
+        {
+          "conversation_id": "c287",
+          "n_turns": 3,
+          "turn_ids": [
+            "user52_c287_0",
+            "user52_c287_1",
+            "user52_c287_2"
+          ]
+        },
+        {
+          "conversation_id": "c321",
+          "n_turns": 6,
+          "turn_ids": [
+            "user52_c321_0",
+            "user52_c321_1",
+            "user52_c321_2",
+            "user52_c321_3",
+            "user52_c321_4",
+            "user52_c321_5"
+          ]
+        },
+        {
+          "conversation_id": "c334",
+          "n_turns": 4,
+          "turn_ids": [
+            "user52_c334_0",
+            "user52_c334_1",
+            "user52_c334_2",
+            "user52_c334_3"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user627",
+      "n_turns": 25,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c3246",
+          "n_turns": 4,
+          "turn_ids": [
+            "user627_c3246_0",
+            "user627_c3246_1",
+            "user627_c3246_2",
+            "user627_c3246_3"
+          ]
+        },
+        {
+          "conversation_id": "c3286",
+          "n_turns": 3,
+          "turn_ids": [
+            "user627_c3286_0",
+            "user627_c3286_1",
+            "user627_c3286_2"
+          ]
+        },
+        {
+          "conversation_id": "c3359",
+          "n_turns": 6,
+          "turn_ids": [
+            "user627_c3359_0",
+            "user627_c3359_1",
+            "user627_c3359_2",
+            "user627_c3359_3",
+            "user627_c3359_4",
+            "user627_c3359_5"
+          ]
+        },
+        {
+          "conversation_id": "c3380",
+          "n_turns": 3,
+          "turn_ids": [
+            "user627_c3380_0",
+            "user627_c3380_1",
+            "user627_c3380_2"
+          ]
+        },
+        {
+          "conversation_id": "c3412",
+          "n_turns": 6,
+          "turn_ids": [
+            "user627_c3412_0",
+            "user627_c3412_1",
+            "user627_c3412_2",
+            "user627_c3412_3",
+            "user627_c3412_4",
+            "user627_c3412_5"
+          ]
+        },
+        {
+          "conversation_id": "c3427",
+          "n_turns": 3,
+          "turn_ids": [
+            "user627_c3427_0",
+            "user627_c3427_1",
+            "user627_c3427_2"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user562",
+      "n_turns": 22,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c3011",
+          "n_turns": 5,
+          "turn_ids": [
+            "user562_c3011_0",
+            "user562_c3011_1",
+            "user562_c3011_2",
+            "user562_c3011_3",
+            "user562_c3011_4"
+          ]
+        },
+        {
+          "conversation_id": "c3046",
+          "n_turns": 4,
+          "turn_ids": [
+            "user562_c3046_0",
+            "user562_c3046_1",
+            "user562_c3046_2",
+            "user562_c3046_3"
+          ]
+        },
+        {
+          "conversation_id": "c3072",
+          "n_turns": 5,
+          "turn_ids": [
+            "user562_c3072_0",
+            "user562_c3072_1",
+            "user562_c3072_2",
+            "user562_c3072_3",
+            "user562_c3072_4"
+          ]
+        },
+        {
+          "conversation_id": "c3079",
+          "n_turns": 3,
+          "turn_ids": [
+            "user562_c3079_0",
+            "user562_c3079_1",
+            "user562_c3079_2"
+          ]
+        },
+        {
+          "conversation_id": "c3092",
+          "n_turns": 3,
+          "turn_ids": [
+            "user562_c3092_0",
+            "user562_c3092_1",
+            "user562_c3092_2"
+          ]
+        },
+        {
+          "conversation_id": "c3100",
+          "n_turns": 2,
+          "turn_ids": [
+            "user562_c3100_0",
+            "user562_c3100_1"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user512",
+      "n_turns": 26,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c2723",
+          "n_turns": 7,
+          "turn_ids": [
+            "user512_c2723_0",
+            "user512_c2723_1",
+            "user512_c2723_2",
+            "user512_c2723_3",
+            "user512_c2723_4",
+            "user512_c2723_5",
+            "user512_c2723_6"
+          ]
+        },
+        {
+          "conversation_id": "c2764",
+          "n_turns": 6,
+          "turn_ids": [
+            "user512_c2764_0",
+            "user512_c2764_1",
+            "user512_c2764_2",
+            "user512_c2764_3",
+            "user512_c2764_4",
+            "user512_c2764_5"
+          ]
+        },
+        {
+          "conversation_id": "c2788",
+          "n_turns": 4,
+          "turn_ids": [
+            "user512_c2788_0",
+            "user512_c2788_1",
+            "user512_c2788_2",
+            "user512_c2788_3"
+          ]
+        },
+        {
+          "conversation_id": "c2815",
+          "n_turns": 2,
+          "turn_ids": [
+            "user512_c2815_0",
+            "user512_c2815_1"
+          ]
+        },
+        {
+          "conversation_id": "c2845",
+          "n_turns": 5,
+          "turn_ids": [
+            "user512_c2845_0",
+            "user512_c2845_1",
+            "user512_c2845_2",
+            "user512_c2845_3",
+            "user512_c2845_4"
+          ]
+        },
+        {
+          "conversation_id": "c2860",
+          "n_turns": 2,
+          "turn_ids": [
+            "user512_c2860_0",
+            "user512_c2860_1"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user285",
+      "n_turns": 26,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c1502",
+          "n_turns": 8,
+          "turn_ids": [
+            "user285_c1502_0",
+            "user285_c1502_1",
+            "user285_c1502_2",
+            "user285_c1502_3",
+            "user285_c1502_4",
+            "user285_c1502_5",
+            "user285_c1502_6",
+            "user285_c1502_7"
+          ]
+        },
+        {
+          "conversation_id": "c1587",
+          "n_turns": 6,
+          "turn_ids": [
+            "user285_c1587_0",
+            "user285_c1587_1",
+            "user285_c1587_2",
+            "user285_c1587_3",
+            "user285_c1587_4",
+            "user285_c1587_5"
+          ]
+        },
+        {
+          "conversation_id": "c1621",
+          "n_turns": 4,
+          "turn_ids": [
+            "user285_c1621_0",
+            "user285_c1621_1",
+            "user285_c1621_2",
+            "user285_c1621_3"
+          ]
+        },
+        {
+          "conversation_id": "c1625",
+          "n_turns": 4,
+          "turn_ids": [
+            "user285_c1625_0",
+            "user285_c1625_1",
+            "user285_c1625_2",
+            "user285_c1625_3"
+          ]
+        },
+        {
+          "conversation_id": "c1628",
+          "n_turns": 2,
+          "turn_ids": [
+            "user285_c1628_0",
+            "user285_c1628_1"
+          ]
+        },
+        {
+          "conversation_id": "c1633",
+          "n_turns": 2,
+          "turn_ids": [
+            "user285_c1633_0",
+            "user285_c1633_1"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user226",
+      "n_turns": 22,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c1201",
+          "n_turns": 9,
+          "turn_ids": [
+            "user226_c1201_0",
+            "user226_c1201_1",
+            "user226_c1201_2",
+            "user226_c1201_3",
+            "user226_c1201_4",
+            "user226_c1201_5",
+            "user226_c1201_6",
+            "user226_c1201_7",
+            "user226_c1201_8"
+          ]
+        },
+        {
+          "conversation_id": "c1204",
+          "n_turns": 3,
+          "turn_ids": [
+            "user226_c1204_0",
+            "user226_c1204_1",
+            "user226_c1204_2"
+          ]
+        },
+        {
+          "conversation_id": "c1205",
+          "n_turns": 2,
+          "turn_ids": [
+            "user226_c1205_0",
+            "user226_c1205_1"
+          ]
+        },
+        {
+          "conversation_id": "c1208",
+          "n_turns": 3,
+          "turn_ids": [
+            "user226_c1208_0",
+            "user226_c1208_1",
+            "user226_c1208_2"
+          ]
+        },
+        {
+          "conversation_id": "c1209",
+          "n_turns": 3,
+          "turn_ids": [
+            "user226_c1209_0",
+            "user226_c1209_1",
+            "user226_c1209_2"
+          ]
+        },
+        {
+          "conversation_id": "c1211",
+          "n_turns": 2,
+          "turn_ids": [
+            "user226_c1211_0",
+            "user226_c1211_1"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user1333",
+      "n_turns": 20,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c7186",
+          "n_turns": 4,
+          "turn_ids": [
+            "user1333_c7186_0",
+            "user1333_c7186_1",
+            "user1333_c7186_2",
+            "user1333_c7186_3"
+          ]
+        },
+        {
+          "conversation_id": "c7191",
+          "n_turns": 4,
+          "turn_ids": [
+            "user1333_c7191_0",
+            "user1333_c7191_1",
+            "user1333_c7191_2",
+            "user1333_c7191_3"
+          ]
+        },
+        {
+          "conversation_id": "c7195",
+          "n_turns": 4,
+          "turn_ids": [
+            "user1333_c7195_0",
+            "user1333_c7195_1",
+            "user1333_c7195_2",
+            "user1333_c7195_3"
+          ]
+        },
+        {
+          "conversation_id": "c7201",
+          "n_turns": 2,
+          "turn_ids": [
+            "user1333_c7201_0",
+            "user1333_c7201_1"
+          ]
+        },
+        {
+          "conversation_id": "c7208",
+          "n_turns": 3,
+          "turn_ids": [
+            "user1333_c7208_0",
+            "user1333_c7208_1",
+            "user1333_c7208_2"
+          ]
+        },
+        {
+          "conversation_id": "c7212",
+          "n_turns": 3,
+          "turn_ids": [
+            "user1333_c7212_0",
+            "user1333_c7212_1",
+            "user1333_c7212_2"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user174",
+      "n_turns": 24,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c943",
+          "n_turns": 3,
+          "turn_ids": [
+            "user174_c943_0",
+            "user174_c943_1",
+            "user174_c943_2"
+          ]
+        },
+        {
+          "conversation_id": "c945",
+          "n_turns": 3,
+          "turn_ids": [
+            "user174_c945_0",
+            "user174_c945_1",
+            "user174_c945_2"
+          ]
+        },
+        {
+          "conversation_id": "c946",
+          "n_turns": 4,
+          "turn_ids": [
+            "user174_c946_0",
+            "user174_c946_1",
+            "user174_c946_2",
+            "user174_c946_3"
+          ]
+        },
+        {
+          "conversation_id": "c949",
+          "n_turns": 7,
+          "turn_ids": [
+            "user174_c949_0",
+            "user174_c949_1",
+            "user174_c949_2",
+            "user174_c949_3",
+            "user174_c949_4",
+            "user174_c949_5",
+            "user174_c949_6"
+          ]
+        },
+        {
+          "conversation_id": "c950",
+          "n_turns": 4,
+          "turn_ids": [
+            "user174_c950_0",
+            "user174_c950_1",
+            "user174_c950_2",
+            "user174_c950_3"
+          ]
+        },
+        {
+          "conversation_id": "c952",
+          "n_turns": 3,
+          "turn_ids": [
+            "user174_c952_0",
+            "user174_c952_1",
+            "user174_c952_2"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user1435",
+      "n_turns": 27,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c7748",
+          "n_turns": 2,
+          "turn_ids": [
+            "user1435_c7748_0",
+            "user1435_c7748_1"
+          ]
+        },
+        {
+          "conversation_id": "c7751",
+          "n_turns": 4,
+          "turn_ids": [
+            "user1435_c7751_0",
+            "user1435_c7751_1",
+            "user1435_c7751_2",
+            "user1435_c7751_3"
+          ]
+        },
+        {
+          "conversation_id": "c7753",
+          "n_turns": 6,
+          "turn_ids": [
+            "user1435_c7753_0",
+            "user1435_c7753_1",
+            "user1435_c7753_2",
+            "user1435_c7753_3",
+            "user1435_c7753_4",
+            "user1435_c7753_5"
+          ]
+        },
+        {
+          "conversation_id": "c7761",
+          "n_turns": 5,
+          "turn_ids": [
+            "user1435_c7761_0",
+            "user1435_c7761_1",
+            "user1435_c7761_2",
+            "user1435_c7761_3",
+            "user1435_c7761_4"
+          ]
+        },
+        {
+          "conversation_id": "c7775",
+          "n_turns": 7,
+          "turn_ids": [
+            "user1435_c7775_0",
+            "user1435_c7775_1",
+            "user1435_c7775_2",
+            "user1435_c7775_3",
+            "user1435_c7775_4",
+            "user1435_c7775_5",
+            "user1435_c7775_6"
+          ]
+        },
+        {
+          "conversation_id": "c7781",
+          "n_turns": 3,
+          "turn_ids": [
+            "user1435_c7781_0",
+            "user1435_c7781_1",
+            "user1435_c7781_2"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user1022",
+      "n_turns": 22,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c5455",
+          "n_turns": 2,
+          "turn_ids": [
+            "user1022_c5455_0",
+            "user1022_c5455_1"
+          ]
+        },
+        {
+          "conversation_id": "c5458",
+          "n_turns": 5,
+          "turn_ids": [
+            "user1022_c5458_0",
+            "user1022_c5458_1",
+            "user1022_c5458_2",
+            "user1022_c5458_3",
+            "user1022_c5458_4"
+          ]
+        },
+        {
+          "conversation_id": "c5462",
+          "n_turns": 3,
+          "turn_ids": [
+            "user1022_c5462_0",
+            "user1022_c5462_1",
+            "user1022_c5462_2"
+          ]
+        },
+        {
+          "conversation_id": "c5469",
+          "n_turns": 4,
+          "turn_ids": [
+            "user1022_c5469_0",
+            "user1022_c5469_1",
+            "user1022_c5469_2",
+            "user1022_c5469_3"
+          ]
+        },
+        {
+          "conversation_id": "c5473",
+          "n_turns": 3,
+          "turn_ids": [
+            "user1022_c5473_0",
+            "user1022_c5473_1",
+            "user1022_c5473_2"
+          ]
+        },
+        {
+          "conversation_id": "c5477",
+          "n_turns": 5,
+          "turn_ids": [
+            "user1022_c5477_0",
+            "user1022_c5477_1",
+            "user1022_c5477_2",
+            "user1022_c5477_3",
+            "user1022_c5477_4"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user63",
+      "n_turns": 21,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c333",
+          "n_turns": 3,
+          "turn_ids": [
+            "user63_c333_0",
+            "user63_c333_1",
+            "user63_c333_2"
+          ]
+        },
+        {
+          "conversation_id": "c353",
+          "n_turns": 5,
+          "turn_ids": [
+            "user63_c353_0",
+            "user63_c353_1",
+            "user63_c353_2",
+            "user63_c353_3",
+            "user63_c353_4"
+          ]
+        },
+        {
+          "conversation_id": "c377",
+          "n_turns": 3,
+          "turn_ids": [
+            "user63_c377_0",
+            "user63_c377_1",
+            "user63_c377_2"
+          ]
+        },
+        {
+          "conversation_id": "c397",
+          "n_turns": 4,
+          "turn_ids": [
+            "user63_c397_0",
+            "user63_c397_1",
+            "user63_c397_2",
+            "user63_c397_3"
+          ]
+        },
+        {
+          "conversation_id": "c411",
+          "n_turns": 4,
+          "turn_ids": [
+            "user63_c411_0",
+            "user63_c411_1",
+            "user63_c411_2",
+            "user63_c411_3"
+          ]
+        },
+        {
+          "conversation_id": "c488",
+          "n_turns": 2,
+          "turn_ids": [
+            "user63_c488_0",
+            "user63_c488_1"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user70",
+      "n_turns": 20,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c308",
+          "n_turns": 5,
+          "turn_ids": [
+            "user70_c308_0",
+            "user70_c308_1",
+            "user70_c308_2",
+            "user70_c308_3",
+            "user70_c308_4"
+          ]
+        },
+        {
+          "conversation_id": "c331",
+          "n_turns": 4,
+          "turn_ids": [
+            "user70_c331_0",
+            "user70_c331_1",
+            "user70_c331_2",
+            "user70_c331_3"
+          ]
+        },
+        {
+          "conversation_id": "c342",
+          "n_turns": 3,
+          "turn_ids": [
+            "user70_c342_0",
+            "user70_c342_1",
+            "user70_c342_2"
+          ]
+        },
+        {
+          "conversation_id": "c351",
+          "n_turns": 3,
+          "turn_ids": [
+            "user70_c351_0",
+            "user70_c351_1",
+            "user70_c351_2"
+          ]
+        },
+        {
+          "conversation_id": "c370",
+          "n_turns": 2,
+          "turn_ids": [
+            "user70_c370_0",
+            "user70_c370_1"
+          ]
+        },
+        {
+          "conversation_id": "c380",
+          "n_turns": 3,
+          "turn_ids": [
+            "user70_c380_0",
+            "user70_c380_1",
+            "user70_c380_2"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user181",
+      "n_turns": 22,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c979",
+          "n_turns": 4,
+          "turn_ids": [
+            "user181_c979_0",
+            "user181_c979_1",
+            "user181_c979_2",
+            "user181_c979_3"
+          ]
+        },
+        {
+          "conversation_id": "c997",
+          "n_turns": 4,
+          "turn_ids": [
+            "user181_c997_0",
+            "user181_c997_1",
+            "user181_c997_2",
+            "user181_c997_3"
+          ]
+        },
+        {
+          "conversation_id": "c1015",
+          "n_turns": 3,
+          "turn_ids": [
+            "user181_c1015_0",
+            "user181_c1015_1",
+            "user181_c1015_2"
+          ]
+        },
+        {
+          "conversation_id": "c1033",
+          "n_turns": 3,
+          "turn_ids": [
+            "user181_c1033_0",
+            "user181_c1033_1",
+            "user181_c1033_2"
+          ]
+        },
+        {
+          "conversation_id": "c1069",
+          "n_turns": 4,
+          "turn_ids": [
+            "user181_c1069_0",
+            "user181_c1069_1",
+            "user181_c1069_2",
+            "user181_c1069_3"
+          ]
+        },
+        {
+          "conversation_id": "c1090",
+          "n_turns": 4,
+          "turn_ids": [
+            "user181_c1090_0",
+            "user181_c1090_1",
+            "user181_c1090_2",
+            "user181_c1090_3"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user508",
+      "n_turns": 23,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c2682",
+          "n_turns": 3,
+          "turn_ids": [
+            "user508_c2682_0",
+            "user508_c2682_1",
+            "user508_c2682_2"
+          ]
+        },
+        {
+          "conversation_id": "c2690",
+          "n_turns": 4,
+          "turn_ids": [
+            "user508_c2690_0",
+            "user508_c2690_1",
+            "user508_c2690_2",
+            "user508_c2690_3"
+          ]
+        },
+        {
+          "conversation_id": "c2701",
+          "n_turns": 6,
+          "turn_ids": [
+            "user508_c2701_0",
+            "user508_c2701_1",
+            "user508_c2701_2",
+            "user508_c2701_3",
+            "user508_c2701_4",
+            "user508_c2701_5"
+          ]
+        },
+        {
+          "conversation_id": "c2709",
+          "n_turns": 2,
+          "turn_ids": [
+            "user508_c2709_0",
+            "user508_c2709_1"
+          ]
+        },
+        {
+          "conversation_id": "c2716",
+          "n_turns": 4,
+          "turn_ids": [
+            "user508_c2716_0",
+            "user508_c2716_1",
+            "user508_c2716_2",
+            "user508_c2716_3"
+          ]
+        },
+        {
+          "conversation_id": "c2729",
+          "n_turns": 4,
+          "turn_ids": [
+            "user508_c2729_0",
+            "user508_c2729_1",
+            "user508_c2729_2",
+            "user508_c2729_3"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user536",
+      "n_turns": 22,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c2841",
+          "n_turns": 4,
+          "turn_ids": [
+            "user536_c2841_0",
+            "user536_c2841_1",
+            "user536_c2841_2",
+            "user536_c2841_3"
+          ]
+        },
+        {
+          "conversation_id": "c2876",
+          "n_turns": 4,
+          "turn_ids": [
+            "user536_c2876_0",
+            "user536_c2876_1",
+            "user536_c2876_2",
+            "user536_c2876_3"
+          ]
+        },
+        {
+          "conversation_id": "c2901",
+          "n_turns": 4,
+          "turn_ids": [
+            "user536_c2901_0",
+            "user536_c2901_1",
+            "user536_c2901_2",
+            "user536_c2901_3"
+          ]
+        },
+        {
+          "conversation_id": "c2905",
+          "n_turns": 3,
+          "turn_ids": [
+            "user536_c2905_0",
+            "user536_c2905_1",
+            "user536_c2905_2"
+          ]
+        },
+        {
+          "conversation_id": "c2912",
+          "n_turns": 3,
+          "turn_ids": [
+            "user536_c2912_0",
+            "user536_c2912_1",
+            "user536_c2912_2"
+          ]
+        },
+        {
+          "conversation_id": "c2916",
+          "n_turns": 4,
+          "turn_ids": [
+            "user536_c2916_0",
+            "user536_c2916_1",
+            "user536_c2916_2",
+            "user536_c2916_3"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user1221",
+      "n_turns": 36,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c6477",
+          "n_turns": 6,
+          "turn_ids": [
+            "user1221_c6477_0",
+            "user1221_c6477_1",
+            "user1221_c6477_2",
+            "user1221_c6477_3",
+            "user1221_c6477_4",
+            "user1221_c6477_5"
+          ]
+        },
+        {
+          "conversation_id": "c6569",
+          "n_turns": 4,
+          "turn_ids": [
+            "user1221_c6569_0",
+            "user1221_c6569_1",
+            "user1221_c6569_2",
+            "user1221_c6569_3"
+          ]
+        },
+        {
+          "conversation_id": "c6683",
+          "n_turns": 7,
+          "turn_ids": [
+            "user1221_c6683_0",
+            "user1221_c6683_1",
+            "user1221_c6683_2",
+            "user1221_c6683_3",
+            "user1221_c6683_4",
+            "user1221_c6683_5",
+            "user1221_c6683_6"
+          ]
+        },
+        {
+          "conversation_id": "c6778",
+          "n_turns": 5,
+          "turn_ids": [
+            "user1221_c6778_0",
+            "user1221_c6778_1",
+            "user1221_c6778_2",
+            "user1221_c6778_3",
+            "user1221_c6778_4"
+          ]
+        },
+        {
+          "conversation_id": "c6831",
+          "n_turns": 9,
+          "turn_ids": [
+            "user1221_c6831_0",
+            "user1221_c6831_1",
+            "user1221_c6831_2",
+            "user1221_c6831_3",
+            "user1221_c6831_4",
+            "user1221_c6831_5",
+            "user1221_c6831_6",
+            "user1221_c6831_7",
+            "user1221_c6831_8"
+          ]
+        },
+        {
+          "conversation_id": "c6872",
+          "n_turns": 5,
+          "turn_ids": [
+            "user1221_c6872_0",
+            "user1221_c6872_1",
+            "user1221_c6872_2",
+            "user1221_c6872_3",
+            "user1221_c6872_4"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user1017",
+      "n_turns": 37,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c234",
+          "n_turns": 10,
+          "turn_ids": [
+            "user1017_c234_0",
+            "user1017_c234_1",
+            "user1017_c234_2",
+            "user1017_c234_3",
+            "user1017_c234_4",
+            "user1017_c234_5",
+            "user1017_c234_6",
+            "user1017_c234_7",
+            "user1017_c234_8",
+            "user1017_c234_9"
+          ]
+        },
+        {
+          "conversation_id": "c251",
+          "n_turns": 6,
+          "turn_ids": [
+            "user1017_c251_0",
+            "user1017_c251_1",
+            "user1017_c251_2",
+            "user1017_c251_3",
+            "user1017_c251_4",
+            "user1017_c251_5"
+          ]
+        },
+        {
+          "conversation_id": "c267",
+          "n_turns": 4,
+          "turn_ids": [
+            "user1017_c267_0",
+            "user1017_c267_1",
+            "user1017_c267_2",
+            "user1017_c267_3"
+          ]
+        },
+        {
+          "conversation_id": "c280",
+          "n_turns": 4,
+          "turn_ids": [
+            "user1017_c280_0",
+            "user1017_c280_1",
+            "user1017_c280_2",
+            "user1017_c280_3"
+          ]
+        },
+        {
+          "conversation_id": "c294",
+          "n_turns": 7,
+          "turn_ids": [
+            "user1017_c294_0",
+            "user1017_c294_1",
+            "user1017_c294_2",
+            "user1017_c294_3",
+            "user1017_c294_4",
+            "user1017_c294_5",
+            "user1017_c294_6"
+          ]
+        },
+        {
+          "conversation_id": "c312",
+          "n_turns": 6,
+          "turn_ids": [
+            "user1017_c312_0",
+            "user1017_c312_1",
+            "user1017_c312_2",
+            "user1017_c312_3",
+            "user1017_c312_4",
+            "user1017_c312_5"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user1387",
+      "n_turns": 21,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c7314",
+          "n_turns": 2,
+          "turn_ids": [
+            "user1387_c7314_0",
+            "user1387_c7314_1"
+          ]
+        },
+        {
+          "conversation_id": "c7350",
+          "n_turns": 3,
+          "turn_ids": [
+            "user1387_c7350_0",
+            "user1387_c7350_1",
+            "user1387_c7350_2"
+          ]
+        },
+        {
+          "conversation_id": "c7806",
+          "n_turns": 4,
+          "turn_ids": [
+            "user1387_c7806_0",
+            "user1387_c7806_1",
+            "user1387_c7806_2",
+            "user1387_c7806_3"
+          ]
+        },
+        {
+          "conversation_id": "c7807",
+          "n_turns": 4,
+          "turn_ids": [
+            "user1387_c7807_0",
+            "user1387_c7807_1",
+            "user1387_c7807_2",
+            "user1387_c7807_3"
+          ]
+        },
+        {
+          "conversation_id": "c7808",
+          "n_turns": 3,
+          "turn_ids": [
+            "user1387_c7808_0",
+            "user1387_c7808_1",
+            "user1387_c7808_2"
+          ]
+        },
+        {
+          "conversation_id": "c7809",
+          "n_turns": 5,
+          "turn_ids": [
+            "user1387_c7809_0",
+            "user1387_c7809_1",
+            "user1387_c7809_2",
+            "user1387_c7809_3",
+            "user1387_c7809_4"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user447",
+      "n_turns": 20,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c2352",
+          "n_turns": 6,
+          "turn_ids": [
+            "user447_c2352_0",
+            "user447_c2352_1",
+            "user447_c2352_2",
+            "user447_c2352_3",
+            "user447_c2352_4",
+            "user447_c2352_5"
+          ]
+        },
+        {
+          "conversation_id": "c2373",
+          "n_turns": 6,
+          "turn_ids": [
+            "user447_c2373_0",
+            "user447_c2373_1",
+            "user447_c2373_2",
+            "user447_c2373_3",
+            "user447_c2373_4",
+            "user447_c2373_5"
+          ]
+        },
+        {
+          "conversation_id": "c2389",
+          "n_turns": 2,
+          "turn_ids": [
+            "user447_c2389_0",
+            "user447_c2389_1"
+          ]
+        },
+        {
+          "conversation_id": "c2397",
+          "n_turns": 2,
+          "turn_ids": [
+            "user447_c2397_0",
+            "user447_c2397_1"
+          ]
+        },
+        {
+          "conversation_id": "c2414",
+          "n_turns": 2,
+          "turn_ids": [
+            "user447_c2414_0",
+            "user447_c2414_1"
+          ]
+        },
+        {
+          "conversation_id": "c2425",
+          "n_turns": 2,
+          "turn_ids": [
+            "user447_c2425_0",
+            "user447_c2425_1"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user1487",
+      "n_turns": 21,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c7896",
+          "n_turns": 2,
+          "turn_ids": [
+            "user1487_c7896_0",
+            "user1487_c7896_1"
+          ]
+        },
+        {
+          "conversation_id": "c7900",
+          "n_turns": 5,
+          "turn_ids": [
+            "user1487_c7900_0",
+            "user1487_c7900_1",
+            "user1487_c7900_2",
+            "user1487_c7900_3",
+            "user1487_c7900_4"
+          ]
+        },
+        {
+          "conversation_id": "c7904",
+          "n_turns": 3,
+          "turn_ids": [
+            "user1487_c7904_0",
+            "user1487_c7904_1",
+            "user1487_c7904_2"
+          ]
+        },
+        {
+          "conversation_id": "c7906",
+          "n_turns": 2,
+          "turn_ids": [
+            "user1487_c7906_0",
+            "user1487_c7906_1"
+          ]
+        },
+        {
+          "conversation_id": "c7908",
+          "n_turns": 4,
+          "turn_ids": [
+            "user1487_c7908_0",
+            "user1487_c7908_1",
+            "user1487_c7908_2",
+            "user1487_c7908_3"
+          ]
+        },
+        {
+          "conversation_id": "c7910",
+          "n_turns": 5,
+          "turn_ids": [
+            "user1487_c7910_0",
+            "user1487_c7910_1",
+            "user1487_c7910_2",
+            "user1487_c7910_3",
+            "user1487_c7910_4"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user1010",
+      "n_turns": 26,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c5350",
+          "n_turns": 2,
+          "turn_ids": [
+            "user1010_c5350_0",
+            "user1010_c5350_1"
+          ]
+        },
+        {
+          "conversation_id": "c5369",
+          "n_turns": 3,
+          "turn_ids": [
+            "user1010_c5369_0",
+            "user1010_c5369_1",
+            "user1010_c5369_2"
+          ]
+        },
+        {
+          "conversation_id": "c5389",
+          "n_turns": 4,
+          "turn_ids": [
+            "user1010_c5389_0",
+            "user1010_c5389_1",
+            "user1010_c5389_2",
+            "user1010_c5389_3"
+          ]
+        },
+        {
+          "conversation_id": "c5399",
+          "n_turns": 6,
+          "turn_ids": [
+            "user1010_c5399_0",
+            "user1010_c5399_1",
+            "user1010_c5399_2",
+            "user1010_c5399_3",
+            "user1010_c5399_4",
+            "user1010_c5399_5"
+          ]
+        },
+        {
+          "conversation_id": "c5409",
+          "n_turns": 7,
+          "turn_ids": [
+            "user1010_c5409_0",
+            "user1010_c5409_1",
+            "user1010_c5409_2",
+            "user1010_c5409_3",
+            "user1010_c5409_4",
+            "user1010_c5409_5",
+            "user1010_c5409_6"
+          ]
+        },
+        {
+          "conversation_id": "c5411",
+          "n_turns": 4,
+          "turn_ids": [
+            "user1010_c5411_0",
+            "user1010_c5411_1",
+            "user1010_c5411_2",
+            "user1010_c5411_3"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user516",
+      "n_turns": 32,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c2717",
+          "n_turns": 3,
+          "turn_ids": [
+            "user516_c2717_0",
+            "user516_c2717_1",
+            "user516_c2717_2"
+          ]
+        },
+        {
+          "conversation_id": "c2741",
+          "n_turns": 5,
+          "turn_ids": [
+            "user516_c2741_0",
+            "user516_c2741_1",
+            "user516_c2741_2",
+            "user516_c2741_3",
+            "user516_c2741_4"
+          ]
+        },
+        {
+          "conversation_id": "c2776",
+          "n_turns": 9,
+          "turn_ids": [
+            "user516_c2776_0",
+            "user516_c2776_1",
+            "user516_c2776_2",
+            "user516_c2776_3",
+            "user516_c2776_4",
+            "user516_c2776_5",
+            "user516_c2776_6",
+            "user516_c2776_7",
+            "user516_c2776_8"
+          ]
+        },
+        {
+          "conversation_id": "c2800",
+          "n_turns": 3,
+          "turn_ids": [
+            "user516_c2800_0",
+            "user516_c2800_1",
+            "user516_c2800_2"
+          ]
+        },
+        {
+          "conversation_id": "c2818",
+          "n_turns": 5,
+          "turn_ids": [
+            "user516_c2818_0",
+            "user516_c2818_1",
+            "user516_c2818_2",
+            "user516_c2818_3",
+            "user516_c2818_4"
+          ]
+        },
+        {
+          "conversation_id": "c2839",
+          "n_turns": 7,
+          "turn_ids": [
+            "user516_c2839_0",
+            "user516_c2839_1",
+            "user516_c2839_2",
+            "user516_c2839_3",
+            "user516_c2839_4",
+            "user516_c2839_5",
+            "user516_c2839_6"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user1083",
+      "n_turns": 22,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c5767",
+          "n_turns": 6,
+          "turn_ids": [
+            "user1083_c5767_0",
+            "user1083_c5767_1",
+            "user1083_c5767_2",
+            "user1083_c5767_3",
+            "user1083_c5767_4",
+            "user1083_c5767_5"
+          ]
+        },
+        {
+          "conversation_id": "c5804",
+          "n_turns": 4,
+          "turn_ids": [
+            "user1083_c5804_0",
+            "user1083_c5804_1",
+            "user1083_c5804_2",
+            "user1083_c5804_3"
+          ]
+        },
+        {
+          "conversation_id": "c5832",
+          "n_turns": 3,
+          "turn_ids": [
+            "user1083_c5832_0",
+            "user1083_c5832_1",
+            "user1083_c5832_2"
+          ]
+        },
+        {
+          "conversation_id": "c5859",
+          "n_turns": 4,
+          "turn_ids": [
+            "user1083_c5859_0",
+            "user1083_c5859_1",
+            "user1083_c5859_2",
+            "user1083_c5859_3"
+          ]
+        },
+        {
+          "conversation_id": "c5875",
+          "n_turns": 3,
+          "turn_ids": [
+            "user1083_c5875_0",
+            "user1083_c5875_1",
+            "user1083_c5875_2"
+          ]
+        },
+        {
+          "conversation_id": "c5896",
+          "n_turns": 2,
+          "turn_ids": [
+            "user1083_c5896_0",
+            "user1083_c5896_1"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user640",
+      "n_turns": 24,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c3405",
+          "n_turns": 4,
+          "turn_ids": [
+            "user640_c3405_0",
+            "user640_c3405_1",
+            "user640_c3405_2",
+            "user640_c3405_3"
+          ]
+        },
+        {
+          "conversation_id": "c3438",
+          "n_turns": 5,
+          "turn_ids": [
+            "user640_c3438_0",
+            "user640_c3438_1",
+            "user640_c3438_2",
+            "user640_c3438_3",
+            "user640_c3438_4"
+          ]
+        },
+        {
+          "conversation_id": "c3447",
+          "n_turns": 2,
+          "turn_ids": [
+            "user640_c3447_0",
+            "user640_c3447_1"
+          ]
+        },
+        {
+          "conversation_id": "c3465",
+          "n_turns": 3,
+          "turn_ids": [
+            "user640_c3465_0",
+            "user640_c3465_1",
+            "user640_c3465_2"
+          ]
+        },
+        {
+          "conversation_id": "c3477",
+          "n_turns": 6,
+          "turn_ids": [
+            "user640_c3477_0",
+            "user640_c3477_1",
+            "user640_c3477_2",
+            "user640_c3477_3",
+            "user640_c3477_4",
+            "user640_c3477_5"
+          ]
+        },
+        {
+          "conversation_id": "c3481",
+          "n_turns": 4,
+          "turn_ids": [
+            "user640_c3481_0",
+            "user640_c3481_1",
+            "user640_c3481_2",
+            "user640_c3481_3"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user21",
+      "n_turns": 22,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c81",
+          "n_turns": 3,
+          "turn_ids": [
+            "user21_c81_0",
+            "user21_c81_1",
+            "user21_c81_2"
+          ]
+        },
+        {
+          "conversation_id": "c118",
+          "n_turns": 5,
+          "turn_ids": [
+            "user21_c118_0",
+            "user21_c118_1",
+            "user21_c118_2",
+            "user21_c118_3",
+            "user21_c118_4"
+          ]
+        },
+        {
+          "conversation_id": "c140",
+          "n_turns": 3,
+          "turn_ids": [
+            "user21_c140_0",
+            "user21_c140_1",
+            "user21_c140_2"
+          ]
+        },
+        {
+          "conversation_id": "c170",
+          "n_turns": 4,
+          "turn_ids": [
+            "user21_c170_0",
+            "user21_c170_1",
+            "user21_c170_2",
+            "user21_c170_3"
+          ]
+        },
+        {
+          "conversation_id": "c185",
+          "n_turns": 3,
+          "turn_ids": [
+            "user21_c185_0",
+            "user21_c185_1",
+            "user21_c185_2"
+          ]
+        },
+        {
+          "conversation_id": "c205",
+          "n_turns": 4,
+          "turn_ids": [
+            "user21_c205_0",
+            "user21_c205_1",
+            "user21_c205_2",
+            "user21_c205_3"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user362",
+      "n_turns": 26,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c1900",
+          "n_turns": 5,
+          "turn_ids": [
+            "user362_c1900_0",
+            "user362_c1900_1",
+            "user362_c1900_2",
+            "user362_c1900_3",
+            "user362_c1900_4"
+          ]
+        },
+        {
+          "conversation_id": "c1929",
+          "n_turns": 2,
+          "turn_ids": [
+            "user362_c1929_0",
+            "user362_c1929_1"
+          ]
+        },
+        {
+          "conversation_id": "c1975",
+          "n_turns": 5,
+          "turn_ids": [
+            "user362_c1975_0",
+            "user362_c1975_1",
+            "user362_c1975_2",
+            "user362_c1975_3",
+            "user362_c1975_4"
+          ]
+        },
+        {
+          "conversation_id": "c2005",
+          "n_turns": 2,
+          "turn_ids": [
+            "user362_c2005_0",
+            "user362_c2005_1"
+          ]
+        },
+        {
+          "conversation_id": "c2051",
+          "n_turns": 5,
+          "turn_ids": [
+            "user362_c2051_0",
+            "user362_c2051_1",
+            "user362_c2051_2",
+            "user362_c2051_3",
+            "user362_c2051_4"
+          ]
+        },
+        {
+          "conversation_id": "c2078",
+          "n_turns": 7,
+          "turn_ids": [
+            "user362_c2078_0",
+            "user362_c2078_1",
+            "user362_c2078_2",
+            "user362_c2078_3",
+            "user362_c2078_4",
+            "user362_c2078_5",
+            "user362_c2078_6"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user1483",
+      "n_turns": 27,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c7883",
+          "n_turns": 2,
+          "turn_ids": [
+            "user1483_c7883_0",
+            "user1483_c7883_1"
+          ]
+        },
+        {
+          "conversation_id": "c7884",
+          "n_turns": 4,
+          "turn_ids": [
+            "user1483_c7884_0",
+            "user1483_c7884_1",
+            "user1483_c7884_2",
+            "user1483_c7884_3"
+          ]
+        },
+        {
+          "conversation_id": "c7888",
+          "n_turns": 6,
+          "turn_ids": [
+            "user1483_c7888_0",
+            "user1483_c7888_1",
+            "user1483_c7888_2",
+            "user1483_c7888_3",
+            "user1483_c7888_4",
+            "user1483_c7888_5"
+          ]
+        },
+        {
+          "conversation_id": "c7894",
+          "n_turns": 8,
+          "turn_ids": [
+            "user1483_c7894_0",
+            "user1483_c7894_1",
+            "user1483_c7894_2",
+            "user1483_c7894_3",
+            "user1483_c7894_4",
+            "user1483_c7894_5",
+            "user1483_c7894_6",
+            "user1483_c7894_7"
+          ]
+        },
+        {
+          "conversation_id": "c7898",
+          "n_turns": 2,
+          "turn_ids": [
+            "user1483_c7898_0",
+            "user1483_c7898_1"
+          ]
+        },
+        {
+          "conversation_id": "c7902",
+          "n_turns": 5,
+          "turn_ids": [
+            "user1483_c7902_0",
+            "user1483_c7902_1",
+            "user1483_c7902_2",
+            "user1483_c7902_3",
+            "user1483_c7902_4"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user775",
+      "n_turns": 21,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c4175",
+          "n_turns": 3,
+          "turn_ids": [
+            "user775_c4175_0",
+            "user775_c4175_1",
+            "user775_c4175_2"
+          ]
+        },
+        {
+          "conversation_id": "c4211",
+          "n_turns": 2,
+          "turn_ids": [
+            "user775_c4211_0",
+            "user775_c4211_1"
+          ]
+        },
+        {
+          "conversation_id": "c4249",
+          "n_turns": 5,
+          "turn_ids": [
+            "user775_c4249_0",
+            "user775_c4249_1",
+            "user775_c4249_2",
+            "user775_c4249_3",
+            "user775_c4249_4"
+          ]
+        },
+        {
+          "conversation_id": "c4258",
+          "n_turns": 4,
+          "turn_ids": [
+            "user775_c4258_0",
+            "user775_c4258_1",
+            "user775_c4258_2",
+            "user775_c4258_3"
+          ]
+        },
+        {
+          "conversation_id": "c4264",
+          "n_turns": 4,
+          "turn_ids": [
+            "user775_c4264_0",
+            "user775_c4264_1",
+            "user775_c4264_2",
+            "user775_c4264_3"
+          ]
+        },
+        {
+          "conversation_id": "c4275",
+          "n_turns": 3,
+          "turn_ids": [
+            "user775_c4275_0",
+            "user775_c4275_1",
+            "user775_c4275_2"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user1459",
+      "n_turns": 22,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c7610",
+          "n_turns": 3,
+          "turn_ids": [
+            "user1459_c7610_0",
+            "user1459_c7610_1",
+            "user1459_c7610_2"
+          ]
+        },
+        {
+          "conversation_id": "c7647",
+          "n_turns": 5,
+          "turn_ids": [
+            "user1459_c7647_0",
+            "user1459_c7647_1",
+            "user1459_c7647_2",
+            "user1459_c7647_3",
+            "user1459_c7647_4"
+          ]
+        },
+        {
+          "conversation_id": "c7655",
+          "n_turns": 2,
+          "turn_ids": [
+            "user1459_c7655_0",
+            "user1459_c7655_1"
+          ]
+        },
+        {
+          "conversation_id": "c7672",
+          "n_turns": 4,
+          "turn_ids": [
+            "user1459_c7672_0",
+            "user1459_c7672_1",
+            "user1459_c7672_2",
+            "user1459_c7672_3"
+          ]
+        },
+        {
+          "conversation_id": "c7693",
+          "n_turns": 5,
+          "turn_ids": [
+            "user1459_c7693_0",
+            "user1459_c7693_1",
+            "user1459_c7693_2",
+            "user1459_c7693_3",
+            "user1459_c7693_4"
+          ]
+        },
+        {
+          "conversation_id": "c7699",
+          "n_turns": 3,
+          "turn_ids": [
+            "user1459_c7699_0",
+            "user1459_c7699_1",
+            "user1459_c7699_2"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user358",
+      "n_turns": 24,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c1863",
+          "n_turns": 4,
+          "turn_ids": [
+            "user358_c1863_0",
+            "user358_c1863_1",
+            "user358_c1863_2",
+            "user358_c1863_3"
+          ]
+        },
+        {
+          "conversation_id": "c1887",
+          "n_turns": 4,
+          "turn_ids": [
+            "user358_c1887_0",
+            "user358_c1887_1",
+            "user358_c1887_2",
+            "user358_c1887_3"
+          ]
+        },
+        {
+          "conversation_id": "c1902",
+          "n_turns": 5,
+          "turn_ids": [
+            "user358_c1902_0",
+            "user358_c1902_1",
+            "user358_c1902_2",
+            "user358_c1902_3",
+            "user358_c1902_4"
+          ]
+        },
+        {
+          "conversation_id": "c1908",
+          "n_turns": 5,
+          "turn_ids": [
+            "user358_c1908_0",
+            "user358_c1908_1",
+            "user358_c1908_2",
+            "user358_c1908_3",
+            "user358_c1908_4"
+          ]
+        },
+        {
+          "conversation_id": "c1919",
+          "n_turns": 3,
+          "turn_ids": [
+            "user358_c1919_0",
+            "user358_c1919_1",
+            "user358_c1919_2"
+          ]
+        },
+        {
+          "conversation_id": "c1928",
+          "n_turns": 3,
+          "turn_ids": [
+            "user358_c1928_0",
+            "user358_c1928_1",
+            "user358_c1928_2"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user492",
+      "n_turns": 24,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c2635",
+          "n_turns": 3,
+          "turn_ids": [
+            "user492_c2635_0",
+            "user492_c2635_1",
+            "user492_c2635_2"
+          ]
+        },
+        {
+          "conversation_id": "c2638",
+          "n_turns": 2,
+          "turn_ids": [
+            "user492_c2638_0",
+            "user492_c2638_1"
+          ]
+        },
+        {
+          "conversation_id": "c2641",
+          "n_turns": 6,
+          "turn_ids": [
+            "user492_c2641_0",
+            "user492_c2641_1",
+            "user492_c2641_2",
+            "user492_c2641_3",
+            "user492_c2641_4",
+            "user492_c2641_5"
+          ]
+        },
+        {
+          "conversation_id": "c2646",
+          "n_turns": 6,
+          "turn_ids": [
+            "user492_c2646_0",
+            "user492_c2646_1",
+            "user492_c2646_2",
+            "user492_c2646_3",
+            "user492_c2646_4",
+            "user492_c2646_5"
+          ]
+        },
+        {
+          "conversation_id": "c2648",
+          "n_turns": 4,
+          "turn_ids": [
+            "user492_c2648_0",
+            "user492_c2648_1",
+            "user492_c2648_2",
+            "user492_c2648_3"
+          ]
+        },
+        {
+          "conversation_id": "c2649",
+          "n_turns": 3,
+          "turn_ids": [
+            "user492_c2649_0",
+            "user492_c2649_1",
+            "user492_c2649_2"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user773",
+      "n_turns": 30,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c4133",
+          "n_turns": 4,
+          "turn_ids": [
+            "user773_c4133_0",
+            "user773_c4133_1",
+            "user773_c4133_2",
+            "user773_c4133_3"
+          ]
+        },
+        {
+          "conversation_id": "c4165",
+          "n_turns": 3,
+          "turn_ids": [
+            "user773_c4165_0",
+            "user773_c4165_1",
+            "user773_c4165_2"
+          ]
+        },
+        {
+          "conversation_id": "c4222",
+          "n_turns": 10,
+          "turn_ids": [
+            "user773_c4222_0",
+            "user773_c4222_1",
+            "user773_c4222_2",
+            "user773_c4222_3",
+            "user773_c4222_4",
+            "user773_c4222_5",
+            "user773_c4222_6",
+            "user773_c4222_7",
+            "user773_c4222_8",
+            "user773_c4222_9"
+          ]
+        },
+        {
+          "conversation_id": "c4237",
+          "n_turns": 3,
+          "turn_ids": [
+            "user773_c4237_0",
+            "user773_c4237_1",
+            "user773_c4237_2"
+          ]
+        },
+        {
+          "conversation_id": "c4252",
+          "n_turns": 6,
+          "turn_ids": [
+            "user773_c4252_0",
+            "user773_c4252_1",
+            "user773_c4252_2",
+            "user773_c4252_3",
+            "user773_c4252_4",
+            "user773_c4252_5"
+          ]
+        },
+        {
+          "conversation_id": "c4261",
+          "n_turns": 4,
+          "turn_ids": [
+            "user773_c4261_0",
+            "user773_c4261_1",
+            "user773_c4261_2",
+            "user773_c4261_3"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user1488",
+      "n_turns": 21,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c7915",
+          "n_turns": 5,
+          "turn_ids": [
+            "user1488_c7915_0",
+            "user1488_c7915_1",
+            "user1488_c7915_2",
+            "user1488_c7915_3",
+            "user1488_c7915_4"
+          ]
+        },
+        {
+          "conversation_id": "c7916",
+          "n_turns": 4,
+          "turn_ids": [
+            "user1488_c7916_0",
+            "user1488_c7916_1",
+            "user1488_c7916_2",
+            "user1488_c7916_3"
+          ]
+        },
+        {
+          "conversation_id": "c7917",
+          "n_turns": 3,
+          "turn_ids": [
+            "user1488_c7917_0",
+            "user1488_c7917_1",
+            "user1488_c7917_2"
+          ]
+        },
+        {
+          "conversation_id": "c7918",
+          "n_turns": 3,
+          "turn_ids": [
+            "user1488_c7918_0",
+            "user1488_c7918_1",
+            "user1488_c7918_2"
+          ]
+        },
+        {
+          "conversation_id": "c7920",
+          "n_turns": 3,
+          "turn_ids": [
+            "user1488_c7920_0",
+            "user1488_c7920_1",
+            "user1488_c7920_2"
+          ]
+        },
+        {
+          "conversation_id": "c7922",
+          "n_turns": 3,
+          "turn_ids": [
+            "user1488_c7922_0",
+            "user1488_c7922_1",
+            "user1488_c7922_2"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user185",
+      "n_turns": 21,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c978",
+          "n_turns": 2,
+          "turn_ids": [
+            "user185_c978_0",
+            "user185_c978_1"
+          ]
+        },
+        {
+          "conversation_id": "c1004",
+          "n_turns": 4,
+          "turn_ids": [
+            "user185_c1004_0",
+            "user185_c1004_1",
+            "user185_c1004_2",
+            "user185_c1004_3"
+          ]
+        },
+        {
+          "conversation_id": "c1023",
+          "n_turns": 3,
+          "turn_ids": [
+            "user185_c1023_0",
+            "user185_c1023_1",
+            "user185_c1023_2"
+          ]
+        },
+        {
+          "conversation_id": "c1057",
+          "n_turns": 4,
+          "turn_ids": [
+            "user185_c1057_0",
+            "user185_c1057_1",
+            "user185_c1057_2",
+            "user185_c1057_3"
+          ]
+        },
+        {
+          "conversation_id": "c1093",
+          "n_turns": 4,
+          "turn_ids": [
+            "user185_c1093_0",
+            "user185_c1093_1",
+            "user185_c1093_2",
+            "user185_c1093_3"
+          ]
+        },
+        {
+          "conversation_id": "c1115",
+          "n_turns": 4,
+          "turn_ids": [
+            "user185_c1115_0",
+            "user185_c1115_1",
+            "user185_c1115_2",
+            "user185_c1115_3"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user887",
+      "n_turns": 25,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c4787",
+          "n_turns": 9,
+          "turn_ids": [
+            "user887_c4787_0",
+            "user887_c4787_1",
+            "user887_c4787_2",
+            "user887_c4787_3",
+            "user887_c4787_4",
+            "user887_c4787_5",
+            "user887_c4787_6",
+            "user887_c4787_7",
+            "user887_c4787_8"
+          ]
+        },
+        {
+          "conversation_id": "c4830",
+          "n_turns": 4,
+          "turn_ids": [
+            "user887_c4830_0",
+            "user887_c4830_1",
+            "user887_c4830_2",
+            "user887_c4830_3"
+          ]
+        },
+        {
+          "conversation_id": "c4860",
+          "n_turns": 3,
+          "turn_ids": [
+            "user887_c4860_0",
+            "user887_c4860_1",
+            "user887_c4860_2"
+          ]
+        },
+        {
+          "conversation_id": "c4871",
+          "n_turns": 2,
+          "turn_ids": [
+            "user887_c4871_0",
+            "user887_c4871_1"
+          ]
+        },
+        {
+          "conversation_id": "c4902",
+          "n_turns": 5,
+          "turn_ids": [
+            "user887_c4902_0",
+            "user887_c4902_1",
+            "user887_c4902_2",
+            "user887_c4902_3",
+            "user887_c4902_4"
+          ]
+        },
+        {
+          "conversation_id": "c4916",
+          "n_turns": 2,
+          "turn_ids": [
+            "user887_c4916_0",
+            "user887_c4916_1"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user204",
+      "n_turns": 20,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c999",
+          "n_turns": 2,
+          "turn_ids": [
+            "user204_c999_0",
+            "user204_c999_1"
+          ]
+        },
+        {
+          "conversation_id": "c1036",
+          "n_turns": 3,
+          "turn_ids": [
+            "user204_c1036_0",
+            "user204_c1036_1",
+            "user204_c1036_2"
+          ]
+        },
+        {
+          "conversation_id": "c1081",
+          "n_turns": 4,
+          "turn_ids": [
+            "user204_c1081_0",
+            "user204_c1081_1",
+            "user204_c1081_2",
+            "user204_c1081_3"
+          ]
+        },
+        {
+          "conversation_id": "c1102",
+          "n_turns": 2,
+          "turn_ids": [
+            "user204_c1102_0",
+            "user204_c1102_1"
+          ]
+        },
+        {
+          "conversation_id": "c1126",
+          "n_turns": 4,
+          "turn_ids": [
+            "user204_c1126_0",
+            "user204_c1126_1",
+            "user204_c1126_2",
+            "user204_c1126_3"
+          ]
+        },
+        {
+          "conversation_id": "c1146",
+          "n_turns": 5,
+          "turn_ids": [
+            "user204_c1146_0",
+            "user204_c1146_1",
+            "user204_c1146_2",
+            "user204_c1146_3",
+            "user204_c1146_4"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user825",
+      "n_turns": 24,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c4444",
+          "n_turns": 8,
+          "turn_ids": [
+            "user825_c4444_0",
+            "user825_c4444_1",
+            "user825_c4444_2",
+            "user825_c4444_3",
+            "user825_c4444_4",
+            "user825_c4444_5",
+            "user825_c4444_6",
+            "user825_c4444_7"
+          ]
+        },
+        {
+          "conversation_id": "c4461",
+          "n_turns": 3,
+          "turn_ids": [
+            "user825_c4461_0",
+            "user825_c4461_1",
+            "user825_c4461_2"
+          ]
+        },
+        {
+          "conversation_id": "c4488",
+          "n_turns": 3,
+          "turn_ids": [
+            "user825_c4488_0",
+            "user825_c4488_1",
+            "user825_c4488_2"
+          ]
+        },
+        {
+          "conversation_id": "c4515",
+          "n_turns": 3,
+          "turn_ids": [
+            "user825_c4515_0",
+            "user825_c4515_1",
+            "user825_c4515_2"
+          ]
+        },
+        {
+          "conversation_id": "c4530",
+          "n_turns": 2,
+          "turn_ids": [
+            "user825_c4530_0",
+            "user825_c4530_1"
+          ]
+        },
+        {
+          "conversation_id": "c4549",
+          "n_turns": 5,
+          "turn_ids": [
+            "user825_c4549_0",
+            "user825_c4549_1",
+            "user825_c4549_2",
+            "user825_c4549_3",
+            "user825_c4549_4"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user800",
+      "n_turns": 23,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c4320",
+          "n_turns": 3,
+          "turn_ids": [
+            "user800_c4320_0",
+            "user800_c4320_1",
+            "user800_c4320_2"
+          ]
+        },
+        {
+          "conversation_id": "c4332",
+          "n_turns": 4,
+          "turn_ids": [
+            "user800_c4332_0",
+            "user800_c4332_1",
+            "user800_c4332_2",
+            "user800_c4332_3"
+          ]
+        },
+        {
+          "conversation_id": "c4359",
+          "n_turns": 6,
+          "turn_ids": [
+            "user800_c4359_0",
+            "user800_c4359_1",
+            "user800_c4359_2",
+            "user800_c4359_3",
+            "user800_c4359_4",
+            "user800_c4359_5"
+          ]
+        },
+        {
+          "conversation_id": "c4385",
+          "n_turns": 2,
+          "turn_ids": [
+            "user800_c4385_0",
+            "user800_c4385_1"
+          ]
+        },
+        {
+          "conversation_id": "c4410",
+          "n_turns": 6,
+          "turn_ids": [
+            "user800_c4410_0",
+            "user800_c4410_1",
+            "user800_c4410_2",
+            "user800_c4410_3",
+            "user800_c4410_4",
+            "user800_c4410_5"
+          ]
+        },
+        {
+          "conversation_id": "c4426",
+          "n_turns": 2,
+          "turn_ids": [
+            "user800_c4426_0",
+            "user800_c4426_1"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user606",
+      "n_turns": 26,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c3200",
+          "n_turns": 3,
+          "turn_ids": [
+            "user606_c3200_0",
+            "user606_c3200_1",
+            "user606_c3200_2"
+          ]
+        },
+        {
+          "conversation_id": "c3251",
+          "n_turns": 5,
+          "turn_ids": [
+            "user606_c3251_0",
+            "user606_c3251_1",
+            "user606_c3251_2",
+            "user606_c3251_3",
+            "user606_c3251_4"
+          ]
+        },
+        {
+          "conversation_id": "c3289",
+          "n_turns": 4,
+          "turn_ids": [
+            "user606_c3289_0",
+            "user606_c3289_1",
+            "user606_c3289_2",
+            "user606_c3289_3"
+          ]
+        },
+        {
+          "conversation_id": "c3314",
+          "n_turns": 2,
+          "turn_ids": [
+            "user606_c3314_0",
+            "user606_c3314_1"
+          ]
+        },
+        {
+          "conversation_id": "c3348",
+          "n_turns": 2,
+          "turn_ids": [
+            "user606_c3348_0",
+            "user606_c3348_1"
+          ]
+        },
+        {
+          "conversation_id": "c3417",
+          "n_turns": 10,
+          "turn_ids": [
+            "user606_c3417_0",
+            "user606_c3417_1",
+            "user606_c3417_2",
+            "user606_c3417_3",
+            "user606_c3417_4",
+            "user606_c3417_5",
+            "user606_c3417_6",
+            "user606_c3417_7",
+            "user606_c3417_8",
+            "user606_c3417_9"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user94",
+      "n_turns": 20,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c448",
+          "n_turns": 2,
+          "turn_ids": [
+            "user94_c448_0",
+            "user94_c448_1"
+          ]
+        },
+        {
+          "conversation_id": "c460",
+          "n_turns": 3,
+          "turn_ids": [
+            "user94_c460_0",
+            "user94_c460_1",
+            "user94_c460_2"
+          ]
+        },
+        {
+          "conversation_id": "c470",
+          "n_turns": 3,
+          "turn_ids": [
+            "user94_c470_0",
+            "user94_c470_1",
+            "user94_c470_2"
+          ]
+        },
+        {
+          "conversation_id": "c490",
+          "n_turns": 5,
+          "turn_ids": [
+            "user94_c490_0",
+            "user94_c490_1",
+            "user94_c490_2",
+            "user94_c490_3",
+            "user94_c490_4"
+          ]
+        },
+        {
+          "conversation_id": "c498",
+          "n_turns": 2,
+          "turn_ids": [
+            "user94_c498_0",
+            "user94_c498_1"
+          ]
+        },
+        {
+          "conversation_id": "c516",
+          "n_turns": 5,
+          "turn_ids": [
+            "user94_c516_0",
+            "user94_c516_1",
+            "user94_c516_2",
+            "user94_c516_3",
+            "user94_c516_4"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user1108",
+      "n_turns": 22,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c5921",
+          "n_turns": 3,
+          "turn_ids": [
+            "user1108_c5921_0",
+            "user1108_c5921_1",
+            "user1108_c5921_2"
+          ]
+        },
+        {
+          "conversation_id": "c5943",
+          "n_turns": 2,
+          "turn_ids": [
+            "user1108_c5943_0",
+            "user1108_c5943_1"
+          ]
+        },
+        {
+          "conversation_id": "c5973",
+          "n_turns": 5,
+          "turn_ids": [
+            "user1108_c5973_0",
+            "user1108_c5973_1",
+            "user1108_c5973_2",
+            "user1108_c5973_3",
+            "user1108_c5973_4"
+          ]
+        },
+        {
+          "conversation_id": "c6004",
+          "n_turns": 4,
+          "turn_ids": [
+            "user1108_c6004_0",
+            "user1108_c6004_1",
+            "user1108_c6004_2",
+            "user1108_c6004_3"
+          ]
+        },
+        {
+          "conversation_id": "c6021",
+          "n_turns": 5,
+          "turn_ids": [
+            "user1108_c6021_0",
+            "user1108_c6021_1",
+            "user1108_c6021_2",
+            "user1108_c6021_3",
+            "user1108_c6021_4"
+          ]
+        },
+        {
+          "conversation_id": "c6034",
+          "n_turns": 3,
+          "turn_ids": [
+            "user1108_c6034_0",
+            "user1108_c6034_1",
+            "user1108_c6034_2"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user1302",
+      "n_turns": 22,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c7059",
+          "n_turns": 3,
+          "turn_ids": [
+            "user1302_c7059_0",
+            "user1302_c7059_1",
+            "user1302_c7059_2"
+          ]
+        },
+        {
+          "conversation_id": "c7060",
+          "n_turns": 4,
+          "turn_ids": [
+            "user1302_c7060_0",
+            "user1302_c7060_1",
+            "user1302_c7060_2",
+            "user1302_c7060_3"
+          ]
+        },
+        {
+          "conversation_id": "c7061",
+          "n_turns": 5,
+          "turn_ids": [
+            "user1302_c7061_0",
+            "user1302_c7061_1",
+            "user1302_c7061_2",
+            "user1302_c7061_3",
+            "user1302_c7061_4"
+          ]
+        },
+        {
+          "conversation_id": "c7062",
+          "n_turns": 4,
+          "turn_ids": [
+            "user1302_c7062_0",
+            "user1302_c7062_1",
+            "user1302_c7062_2",
+            "user1302_c7062_3"
+          ]
+        },
+        {
+          "conversation_id": "c7063",
+          "n_turns": 2,
+          "turn_ids": [
+            "user1302_c7063_0",
+            "user1302_c7063_1"
+          ]
+        },
+        {
+          "conversation_id": "c7064",
+          "n_turns": 4,
+          "turn_ids": [
+            "user1302_c7064_0",
+            "user1302_c7064_1",
+            "user1302_c7064_2",
+            "user1302_c7064_3"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user272",
+      "n_turns": 21,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c1342",
+          "n_turns": 3,
+          "turn_ids": [
+            "user272_c1342_0",
+            "user272_c1342_1",
+            "user272_c1342_2"
+          ]
+        },
+        {
+          "conversation_id": "c1363",
+          "n_turns": 2,
+          "turn_ids": [
+            "user272_c1363_0",
+            "user272_c1363_1"
+          ]
+        },
+        {
+          "conversation_id": "c1397",
+          "n_turns": 5,
+          "turn_ids": [
+            "user272_c1397_0",
+            "user272_c1397_1",
+            "user272_c1397_2",
+            "user272_c1397_3",
+            "user272_c1397_4"
+          ]
+        },
+        {
+          "conversation_id": "c1434",
+          "n_turns": 4,
+          "turn_ids": [
+            "user272_c1434_0",
+            "user272_c1434_1",
+            "user272_c1434_2",
+            "user272_c1434_3"
+          ]
+        },
+        {
+          "conversation_id": "c1465",
+          "n_turns": 3,
+          "turn_ids": [
+            "user272_c1465_0",
+            "user272_c1465_1",
+            "user272_c1465_2"
+          ]
+        },
+        {
+          "conversation_id": "c1494",
+          "n_turns": 4,
+          "turn_ids": [
+            "user272_c1494_0",
+            "user272_c1494_1",
+            "user272_c1494_2",
+            "user272_c1494_3"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user874",
+      "n_turns": 31,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c4720",
+          "n_turns": 8,
+          "turn_ids": [
+            "user874_c4720_0",
+            "user874_c4720_1",
+            "user874_c4720_2",
+            "user874_c4720_3",
+            "user874_c4720_4",
+            "user874_c4720_5",
+            "user874_c4720_6",
+            "user874_c4720_7"
+          ]
+        },
+        {
+          "conversation_id": "c4786",
+          "n_turns": 6,
+          "turn_ids": [
+            "user874_c4786_0",
+            "user874_c4786_1",
+            "user874_c4786_2",
+            "user874_c4786_3",
+            "user874_c4786_4",
+            "user874_c4786_5"
+          ]
+        },
+        {
+          "conversation_id": "c4838",
+          "n_turns": 5,
+          "turn_ids": [
+            "user874_c4838_0",
+            "user874_c4838_1",
+            "user874_c4838_2",
+            "user874_c4838_3",
+            "user874_c4838_4"
+          ]
+        },
+        {
+          "conversation_id": "c4876",
+          "n_turns": 5,
+          "turn_ids": [
+            "user874_c4876_0",
+            "user874_c4876_1",
+            "user874_c4876_2",
+            "user874_c4876_3",
+            "user874_c4876_4"
+          ]
+        },
+        {
+          "conversation_id": "c4890",
+          "n_turns": 3,
+          "turn_ids": [
+            "user874_c4890_0",
+            "user874_c4890_1",
+            "user874_c4890_2"
+          ]
+        },
+        {
+          "conversation_id": "c4909",
+          "n_turns": 4,
+          "turn_ids": [
+            "user874_c4909_0",
+            "user874_c4909_1",
+            "user874_c4909_2",
+            "user874_c4909_3"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user151",
+      "n_turns": 22,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c748",
+          "n_turns": 4,
+          "turn_ids": [
+            "user151_c748_0",
+            "user151_c748_1",
+            "user151_c748_2",
+            "user151_c748_3"
+          ]
+        },
+        {
+          "conversation_id": "c793",
+          "n_turns": 3,
+          "turn_ids": [
+            "user151_c793_0",
+            "user151_c793_1",
+            "user151_c793_2"
+          ]
+        },
+        {
+          "conversation_id": "c827",
+          "n_turns": 2,
+          "turn_ids": [
+            "user151_c827_0",
+            "user151_c827_1"
+          ]
+        },
+        {
+          "conversation_id": "c853",
+          "n_turns": 3,
+          "turn_ids": [
+            "user151_c853_0",
+            "user151_c853_1",
+            "user151_c853_2"
+          ]
+        },
+        {
+          "conversation_id": "c874",
+          "n_turns": 6,
+          "turn_ids": [
+            "user151_c874_0",
+            "user151_c874_1",
+            "user151_c874_2",
+            "user151_c874_3",
+            "user151_c874_4",
+            "user151_c874_5"
+          ]
+        },
+        {
+          "conversation_id": "c880",
+          "n_turns": 4,
+          "turn_ids": [
+            "user151_c880_0",
+            "user151_c880_1",
+            "user151_c880_2",
+            "user151_c880_3"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user1356",
+      "n_turns": 25,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c7247",
+          "n_turns": 5,
+          "turn_ids": [
+            "user1356_c7247_0",
+            "user1356_c7247_1",
+            "user1356_c7247_2",
+            "user1356_c7247_3",
+            "user1356_c7247_4"
+          ]
+        },
+        {
+          "conversation_id": "c7278",
+          "n_turns": 4,
+          "turn_ids": [
+            "user1356_c7278_0",
+            "user1356_c7278_1",
+            "user1356_c7278_2",
+            "user1356_c7278_3"
+          ]
+        },
+        {
+          "conversation_id": "c7317",
+          "n_turns": 3,
+          "turn_ids": [
+            "user1356_c7317_0",
+            "user1356_c7317_1",
+            "user1356_c7317_2"
+          ]
+        },
+        {
+          "conversation_id": "c7374",
+          "n_turns": 5,
+          "turn_ids": [
+            "user1356_c7374_0",
+            "user1356_c7374_1",
+            "user1356_c7374_2",
+            "user1356_c7374_3",
+            "user1356_c7374_4"
+          ]
+        },
+        {
+          "conversation_id": "c7549",
+          "n_turns": 4,
+          "turn_ids": [
+            "user1356_c7549_0",
+            "user1356_c7549_1",
+            "user1356_c7549_2",
+            "user1356_c7549_3"
+          ]
+        },
+        {
+          "conversation_id": "c7565",
+          "n_turns": 4,
+          "turn_ids": [
+            "user1356_c7565_0",
+            "user1356_c7565_1",
+            "user1356_c7565_2",
+            "user1356_c7565_3"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user674",
+      "n_turns": 28,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c3581",
+          "n_turns": 7,
+          "turn_ids": [
+            "user674_c3581_0",
+            "user674_c3581_1",
+            "user674_c3581_2",
+            "user674_c3581_3",
+            "user674_c3581_4",
+            "user674_c3581_5",
+            "user674_c3581_6"
+          ]
+        },
+        {
+          "conversation_id": "c3597",
+          "n_turns": 5,
+          "turn_ids": [
+            "user674_c3597_0",
+            "user674_c3597_1",
+            "user674_c3597_2",
+            "user674_c3597_3",
+            "user674_c3597_4"
+          ]
+        },
+        {
+          "conversation_id": "c3614",
+          "n_turns": 4,
+          "turn_ids": [
+            "user674_c3614_0",
+            "user674_c3614_1",
+            "user674_c3614_2",
+            "user674_c3614_3"
+          ]
+        },
+        {
+          "conversation_id": "c3686",
+          "n_turns": 3,
+          "turn_ids": [
+            "user674_c3686_0",
+            "user674_c3686_1",
+            "user674_c3686_2"
+          ]
+        },
+        {
+          "conversation_id": "c3736",
+          "n_turns": 4,
+          "turn_ids": [
+            "user674_c3736_0",
+            "user674_c3736_1",
+            "user674_c3736_2",
+            "user674_c3736_3"
+          ]
+        },
+        {
+          "conversation_id": "c3782",
+          "n_turns": 5,
+          "turn_ids": [
+            "user674_c3782_0",
+            "user674_c3782_1",
+            "user674_c3782_2",
+            "user674_c3782_3",
+            "user674_c3782_4"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user839",
+      "n_turns": 23,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c4557",
+          "n_turns": 7,
+          "turn_ids": [
+            "user839_c4557_0",
+            "user839_c4557_1",
+            "user839_c4557_2",
+            "user839_c4557_3",
+            "user839_c4557_4",
+            "user839_c4557_5",
+            "user839_c4557_6"
+          ]
+        },
+        {
+          "conversation_id": "c4610",
+          "n_turns": 3,
+          "turn_ids": [
+            "user839_c4610_0",
+            "user839_c4610_1",
+            "user839_c4610_2"
+          ]
+        },
+        {
+          "conversation_id": "c4636",
+          "n_turns": 3,
+          "turn_ids": [
+            "user839_c4636_0",
+            "user839_c4636_1",
+            "user839_c4636_2"
+          ]
+        },
+        {
+          "conversation_id": "c4651",
+          "n_turns": 2,
+          "turn_ids": [
+            "user839_c4651_0",
+            "user839_c4651_1"
+          ]
+        },
+        {
+          "conversation_id": "c4668",
+          "n_turns": 5,
+          "turn_ids": [
+            "user839_c4668_0",
+            "user839_c4668_1",
+            "user839_c4668_2",
+            "user839_c4668_3",
+            "user839_c4668_4"
+          ]
+        },
+        {
+          "conversation_id": "c4681",
+          "n_turns": 3,
+          "turn_ids": [
+            "user839_c4681_0",
+            "user839_c4681_1",
+            "user839_c4681_2"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user431",
+      "n_turns": 27,
+      "n_sessions": 6,
+      "sessions": [
+        {
+          "conversation_id": "c2311",
+          "n_turns": 3,
+          "turn_ids": [
+            "user431_c2311_0",
+            "user431_c2311_1",
+            "user431_c2311_2"
+          ]
+        },
+        {
+          "conversation_id": "c2312",
+          "n_turns": 5,
+          "turn_ids": [
+            "user431_c2312_0",
+            "user431_c2312_1",
+            "user431_c2312_2",
+            "user431_c2312_3",
+            "user431_c2312_4"
+          ]
+        },
+        {
+          "conversation_id": "c2313",
+          "n_turns": 3,
+          "turn_ids": [
+            "user431_c2313_0",
+            "user431_c2313_1",
+            "user431_c2313_2"
+          ]
+        },
+        {
+          "conversation_id": "c2314",
+          "n_turns": 6,
+          "turn_ids": [
+            "user431_c2314_0",
+            "user431_c2314_1",
+            "user431_c2314_2",
+            "user431_c2314_3",
+            "user431_c2314_4",
+            "user431_c2314_5"
+          ]
+        },
+        {
+          "conversation_id": "c2315",
+          "n_turns": 5,
+          "turn_ids": [
+            "user431_c2315_0",
+            "user431_c2315_1",
+            "user431_c2315_2",
+            "user431_c2315_3",
+            "user431_c2315_4"
+          ]
+        },
+        {
+          "conversation_id": "c2316",
+          "n_turns": 5,
+          "turn_ids": [
+            "user431_c2316_0",
+            "user431_c2316_1",
+            "user431_c2316_2",
+            "user431_c2316_3",
+            "user431_c2316_4"
+          ]
+        }
+      ]
+    }
+  ]
+}

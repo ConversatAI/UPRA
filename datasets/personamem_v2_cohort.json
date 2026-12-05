@@ -1,0 +1,2011 @@
+{
+  "dataset": "personamem_v2",
+  "seed": 42,
+  "n_users_sampled": 1000,
+  "users_per_run": 50,
+  "selection": "load_data(n_users, seed)[:users_per_run]",
+  "hypertrace_commit": "4d471be0838420597e4896f3959957593d12d2f4",
+  "python": "3.12.14 (main, Aug 12 2026, 13:57:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "n_eligible_users": 162,
+  "n_eligible_turns": 4397,
+  "n_users": 50,
+  "n_turns": 1335,
+  "source": {
+    "benchmark_text": {
+      "dataset_name": "persona_mem-v2",
+      "config_name": "benchmark",
+      "split": "benchmark_text",
+      "num_rows": 5000,
+      "version": "0.0.0",
+      "fingerprint": "dd2350cb7bd78628"
+    }
+  },
+  "users": [
+    {
+      "user_id": "personamem_v2_521",
+      "n_turns": 26,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_521_benchmark_text",
+          "n_turns": 26,
+          "turn_ids": [
+            "personamem_v2_521_0",
+            "personamem_v2_521_1",
+            "personamem_v2_521_2",
+            "personamem_v2_521_3",
+            "personamem_v2_521_4",
+            "personamem_v2_521_5",
+            "personamem_v2_521_6",
+            "personamem_v2_521_7",
+            "personamem_v2_521_8",
+            "personamem_v2_521_9",
+            "personamem_v2_521_10",
+            "personamem_v2_521_11",
+            "personamem_v2_521_12",
+            "personamem_v2_521_13",
+            "personamem_v2_521_14",
+            "personamem_v2_521_15",
+            "personamem_v2_521_16",
+            "personamem_v2_521_17",
+            "personamem_v2_521_18",
+            "personamem_v2_521_19",
+            "personamem_v2_521_20",
+            "personamem_v2_521_21",
+            "personamem_v2_521_22",
+            "personamem_v2_521_23",
+            "personamem_v2_521_24",
+            "personamem_v2_521_25"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_737",
+      "n_turns": 30,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_737_benchmark_text",
+          "n_turns": 30,
+          "turn_ids": [
+            "personamem_v2_737_26",
+            "personamem_v2_737_27",
+            "personamem_v2_737_28",
+            "personamem_v2_737_29",
+            "personamem_v2_737_30",
+            "personamem_v2_737_31",
+            "personamem_v2_737_32",
+            "personamem_v2_737_33",
+            "personamem_v2_737_34",
+            "personamem_v2_737_35",
+            "personamem_v2_737_36",
+            "personamem_v2_737_37",
+            "personamem_v2_737_38",
+            "personamem_v2_737_39",
+            "personamem_v2_737_40",
+            "personamem_v2_737_41",
+            "personamem_v2_737_42",
+            "personamem_v2_737_43",
+            "personamem_v2_737_44",
+            "personamem_v2_737_45",
+            "personamem_v2_737_46",
+            "personamem_v2_737_47",
+            "personamem_v2_737_48",
+            "personamem_v2_737_49",
+            "personamem_v2_737_50",
+            "personamem_v2_737_51",
+            "personamem_v2_737_52",
+            "personamem_v2_737_53",
+            "personamem_v2_737_54",
+            "personamem_v2_737_55"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_740",
+      "n_turns": 29,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_740_benchmark_text",
+          "n_turns": 29,
+          "turn_ids": [
+            "personamem_v2_740_56",
+            "personamem_v2_740_57",
+            "personamem_v2_740_58",
+            "personamem_v2_740_59",
+            "personamem_v2_740_60",
+            "personamem_v2_740_61",
+            "personamem_v2_740_62",
+            "personamem_v2_740_63",
+            "personamem_v2_740_64",
+            "personamem_v2_740_65",
+            "personamem_v2_740_66",
+            "personamem_v2_740_67",
+            "personamem_v2_740_68",
+            "personamem_v2_740_69",
+            "personamem_v2_740_70",
+            "personamem_v2_740_71",
+            "personamem_v2_740_72",
+            "personamem_v2_740_73",
+            "personamem_v2_740_74",
+            "personamem_v2_740_75",
+            "personamem_v2_740_76",
+            "personamem_v2_740_77",
+            "personamem_v2_740_78",
+            "personamem_v2_740_79",
+            "personamem_v2_740_80",
+            "personamem_v2_740_81",
+            "personamem_v2_740_82",
+            "personamem_v2_740_83",
+            "personamem_v2_740_84"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_660",
+      "n_turns": 22,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_660_benchmark_text",
+          "n_turns": 22,
+          "turn_ids": [
+            "personamem_v2_660_85",
+            "personamem_v2_660_86",
+            "personamem_v2_660_87",
+            "personamem_v2_660_88",
+            "personamem_v2_660_89",
+            "personamem_v2_660_90",
+            "personamem_v2_660_91",
+            "personamem_v2_660_92",
+            "personamem_v2_660_93",
+            "personamem_v2_660_94",
+            "personamem_v2_660_95",
+            "personamem_v2_660_96",
+            "personamem_v2_660_97",
+            "personamem_v2_660_98",
+            "personamem_v2_660_99",
+            "personamem_v2_660_100",
+            "personamem_v2_660_101",
+            "personamem_v2_660_102",
+            "personamem_v2_660_103",
+            "personamem_v2_660_104",
+            "personamem_v2_660_105",
+            "personamem_v2_660_106"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_411",
+      "n_turns": 22,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_411_benchmark_text",
+          "n_turns": 22,
+          "turn_ids": [
+            "personamem_v2_411_107",
+            "personamem_v2_411_108",
+            "personamem_v2_411_109",
+            "personamem_v2_411_110",
+            "personamem_v2_411_111",
+            "personamem_v2_411_112",
+            "personamem_v2_411_113",
+            "personamem_v2_411_114",
+            "personamem_v2_411_115",
+            "personamem_v2_411_116",
+            "personamem_v2_411_117",
+            "personamem_v2_411_118",
+            "personamem_v2_411_119",
+            "personamem_v2_411_120",
+            "personamem_v2_411_121",
+            "personamem_v2_411_122",
+            "personamem_v2_411_123",
+            "personamem_v2_411_124",
+            "personamem_v2_411_125",
+            "personamem_v2_411_126",
+            "personamem_v2_411_127",
+            "personamem_v2_411_128"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_678",
+      "n_turns": 23,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_678_benchmark_text",
+          "n_turns": 23,
+          "turn_ids": [
+            "personamem_v2_678_129",
+            "personamem_v2_678_130",
+            "personamem_v2_678_131",
+            "personamem_v2_678_132",
+            "personamem_v2_678_133",
+            "personamem_v2_678_134",
+            "personamem_v2_678_135",
+            "personamem_v2_678_136",
+            "personamem_v2_678_137",
+            "personamem_v2_678_138",
+            "personamem_v2_678_139",
+            "personamem_v2_678_140",
+            "personamem_v2_678_141",
+            "personamem_v2_678_142",
+            "personamem_v2_678_143",
+            "personamem_v2_678_144",
+            "personamem_v2_678_145",
+            "personamem_v2_678_146",
+            "personamem_v2_678_147",
+            "personamem_v2_678_148",
+            "personamem_v2_678_149",
+            "personamem_v2_678_150",
+            "personamem_v2_678_151"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_626",
+      "n_turns": 29,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_626_benchmark_text",
+          "n_turns": 29,
+          "turn_ids": [
+            "personamem_v2_626_152",
+            "personamem_v2_626_153",
+            "personamem_v2_626_154",
+            "personamem_v2_626_155",
+            "personamem_v2_626_156",
+            "personamem_v2_626_157",
+            "personamem_v2_626_158",
+            "personamem_v2_626_159",
+            "personamem_v2_626_160",
+            "personamem_v2_626_161",
+            "personamem_v2_626_162",
+            "personamem_v2_626_163",
+            "personamem_v2_626_164",
+            "personamem_v2_626_165",
+            "personamem_v2_626_166",
+            "personamem_v2_626_167",
+            "personamem_v2_626_168",
+            "personamem_v2_626_169",
+            "personamem_v2_626_170",
+            "personamem_v2_626_171",
+            "personamem_v2_626_172",
+            "personamem_v2_626_173",
+            "personamem_v2_626_174",
+            "personamem_v2_626_175",
+            "personamem_v2_626_176",
+            "personamem_v2_626_177",
+            "personamem_v2_626_178",
+            "personamem_v2_626_179",
+            "personamem_v2_626_180"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_513",
+      "n_turns": 23,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_513_benchmark_text",
+          "n_turns": 23,
+          "turn_ids": [
+            "personamem_v2_513_181",
+            "personamem_v2_513_182",
+            "personamem_v2_513_183",
+            "personamem_v2_513_184",
+            "personamem_v2_513_185",
+            "personamem_v2_513_186",
+            "personamem_v2_513_187",
+            "personamem_v2_513_188",
+            "personamem_v2_513_189",
+            "personamem_v2_513_190",
+            "personamem_v2_513_191",
+            "personamem_v2_513_192",
+            "personamem_v2_513_193",
+            "personamem_v2_513_194",
+            "personamem_v2_513_195",
+            "personamem_v2_513_196",
+            "personamem_v2_513_197",
+            "personamem_v2_513_198",
+            "personamem_v2_513_199",
+            "personamem_v2_513_200",
+            "personamem_v2_513_201",
+            "personamem_v2_513_202",
+            "personamem_v2_513_203"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_859",
+      "n_turns": 26,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_859_benchmark_text",
+          "n_turns": 26,
+          "turn_ids": [
+            "personamem_v2_859_204",
+            "personamem_v2_859_205",
+            "personamem_v2_859_206",
+            "personamem_v2_859_207",
+            "personamem_v2_859_208",
+            "personamem_v2_859_209",
+            "personamem_v2_859_210",
+            "personamem_v2_859_211",
+            "personamem_v2_859_212",
+            "personamem_v2_859_213",
+            "personamem_v2_859_214",
+            "personamem_v2_859_215",
+            "personamem_v2_859_216",
+            "personamem_v2_859_217",
+            "personamem_v2_859_218",
+            "personamem_v2_859_219",
+            "personamem_v2_859_220",
+            "personamem_v2_859_221",
+            "personamem_v2_859_222",
+            "personamem_v2_859_223",
+            "personamem_v2_859_224",
+            "personamem_v2_859_225",
+            "personamem_v2_859_226",
+            "personamem_v2_859_227",
+            "personamem_v2_859_228",
+            "personamem_v2_859_229"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_136",
+      "n_turns": 26,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_136_benchmark_text",
+          "n_turns": 26,
+          "turn_ids": [
+            "personamem_v2_136_230",
+            "personamem_v2_136_231",
+            "personamem_v2_136_232",
+            "personamem_v2_136_233",
+            "personamem_v2_136_234",
+            "personamem_v2_136_235",
+            "personamem_v2_136_236",
+            "personamem_v2_136_237",
+            "personamem_v2_136_238",
+            "personamem_v2_136_239",
+            "personamem_v2_136_240",
+            "personamem_v2_136_241",
+            "personamem_v2_136_242",
+            "personamem_v2_136_243",
+            "personamem_v2_136_244",
+            "personamem_v2_136_245",
+            "personamem_v2_136_246",
+            "personamem_v2_136_247",
+            "personamem_v2_136_248",
+            "personamem_v2_136_249",
+            "personamem_v2_136_250",
+            "personamem_v2_136_251",
+            "personamem_v2_136_252",
+            "personamem_v2_136_253",
+            "personamem_v2_136_254",
+            "personamem_v2_136_255"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_811",
+      "n_turns": 26,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_811_benchmark_text",
+          "n_turns": 26,
+          "turn_ids": [
+            "personamem_v2_811_256",
+            "personamem_v2_811_257",
+            "personamem_v2_811_258",
+            "personamem_v2_811_259",
+            "personamem_v2_811_260",
+            "personamem_v2_811_261",
+            "personamem_v2_811_262",
+            "personamem_v2_811_263",
+            "personamem_v2_811_264",
+            "personamem_v2_811_265",
+            "personamem_v2_811_266",
+            "personamem_v2_811_267",
+            "personamem_v2_811_268",
+            "personamem_v2_811_269",
+            "personamem_v2_811_270",
+            "personamem_v2_811_271",
+            "personamem_v2_811_272",
+            "personamem_v2_811_273",
+            "personamem_v2_811_274",
+            "personamem_v2_811_275",
+            "personamem_v2_811_276",
+            "personamem_v2_811_277",
+            "personamem_v2_811_278",
+            "personamem_v2_811_279",
+            "personamem_v2_811_280",
+            "personamem_v2_811_281"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_76",
+      "n_turns": 31,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_76_benchmark_text",
+          "n_turns": 31,
+          "turn_ids": [
+            "personamem_v2_76_282",
+            "personamem_v2_76_283",
+            "personamem_v2_76_284",
+            "personamem_v2_76_285",
+            "personamem_v2_76_286",
+            "personamem_v2_76_287",
+            "personamem_v2_76_288",
+            "personamem_v2_76_289",
+            "personamem_v2_76_290",
+            "personamem_v2_76_291",
+            "personamem_v2_76_292",
+            "personamem_v2_76_293",
+            "personamem_v2_76_294",
+            "personamem_v2_76_295",
+            "personamem_v2_76_296",
+            "personamem_v2_76_297",
+            "personamem_v2_76_298",
+            "personamem_v2_76_299",
+            "personamem_v2_76_300",
+            "personamem_v2_76_301",
+            "personamem_v2_76_302",
+            "personamem_v2_76_303",
+            "personamem_v2_76_304",
+            "personamem_v2_76_305",
+            "personamem_v2_76_306",
+            "personamem_v2_76_307",
+            "personamem_v2_76_308",
+            "personamem_v2_76_309",
+            "personamem_v2_76_310",
+            "personamem_v2_76_311",
+            "personamem_v2_76_312"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_636",
+      "n_turns": 30,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_636_benchmark_text",
+          "n_turns": 30,
+          "turn_ids": [
+            "personamem_v2_636_313",
+            "personamem_v2_636_314",
+            "personamem_v2_636_315",
+            "personamem_v2_636_316",
+            "personamem_v2_636_317",
+            "personamem_v2_636_318",
+            "personamem_v2_636_319",
+            "personamem_v2_636_320",
+            "personamem_v2_636_321",
+            "personamem_v2_636_322",
+            "personamem_v2_636_323",
+            "personamem_v2_636_324",
+            "personamem_v2_636_325",
+            "personamem_v2_636_326",
+            "personamem_v2_636_327",
+            "personamem_v2_636_328",
+            "personamem_v2_636_329",
+            "personamem_v2_636_330",
+            "personamem_v2_636_331",
+            "personamem_v2_636_332",
+            "personamem_v2_636_333",
+            "personamem_v2_636_334",
+            "personamem_v2_636_335",
+            "personamem_v2_636_336",
+            "personamem_v2_636_337",
+            "personamem_v2_636_338",
+            "personamem_v2_636_339",
+            "personamem_v2_636_340",
+            "personamem_v2_636_341",
+            "personamem_v2_636_342"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_973",
+      "n_turns": 31,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_973_benchmark_text",
+          "n_turns": 31,
+          "turn_ids": [
+            "personamem_v2_973_343",
+            "personamem_v2_973_344",
+            "personamem_v2_973_345",
+            "personamem_v2_973_346",
+            "personamem_v2_973_347",
+            "personamem_v2_973_348",
+            "personamem_v2_973_349",
+            "personamem_v2_973_350",
+            "personamem_v2_973_351",
+            "personamem_v2_973_352",
+            "personamem_v2_973_353",
+            "personamem_v2_973_354",
+            "personamem_v2_973_355",
+            "personamem_v2_973_356",
+            "personamem_v2_973_357",
+            "personamem_v2_973_358",
+            "personamem_v2_973_359",
+            "personamem_v2_973_360",
+            "personamem_v2_973_361",
+            "personamem_v2_973_362",
+            "personamem_v2_973_363",
+            "personamem_v2_973_364",
+            "personamem_v2_973_365",
+            "personamem_v2_973_366",
+            "personamem_v2_973_367",
+            "personamem_v2_973_368",
+            "personamem_v2_973_369",
+            "personamem_v2_973_370",
+            "personamem_v2_973_371",
+            "personamem_v2_973_372",
+            "personamem_v2_973_373"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_938",
+      "n_turns": 30,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_938_benchmark_text",
+          "n_turns": 30,
+          "turn_ids": [
+            "personamem_v2_938_374",
+            "personamem_v2_938_375",
+            "personamem_v2_938_376",
+            "personamem_v2_938_377",
+            "personamem_v2_938_378",
+            "personamem_v2_938_379",
+            "personamem_v2_938_380",
+            "personamem_v2_938_381",
+            "personamem_v2_938_382",
+            "personamem_v2_938_383",
+            "personamem_v2_938_384",
+            "personamem_v2_938_385",
+            "personamem_v2_938_386",
+            "personamem_v2_938_387",
+            "personamem_v2_938_388",
+            "personamem_v2_938_389",
+            "personamem_v2_938_390",
+            "personamem_v2_938_391",
+            "personamem_v2_938_392",
+            "personamem_v2_938_393",
+            "personamem_v2_938_394",
+            "personamem_v2_938_395",
+            "personamem_v2_938_396",
+            "personamem_v2_938_397",
+            "personamem_v2_938_398",
+            "personamem_v2_938_399",
+            "personamem_v2_938_400",
+            "personamem_v2_938_401",
+            "personamem_v2_938_402",
+            "personamem_v2_938_403"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_899",
+      "n_turns": 28,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_899_benchmark_text",
+          "n_turns": 28,
+          "turn_ids": [
+            "personamem_v2_899_404",
+            "personamem_v2_899_405",
+            "personamem_v2_899_406",
+            "personamem_v2_899_407",
+            "personamem_v2_899_408",
+            "personamem_v2_899_409",
+            "personamem_v2_899_410",
+            "personamem_v2_899_411",
+            "personamem_v2_899_412",
+            "personamem_v2_899_413",
+            "personamem_v2_899_414",
+            "personamem_v2_899_415",
+            "personamem_v2_899_416",
+            "personamem_v2_899_417",
+            "personamem_v2_899_418",
+            "personamem_v2_899_419",
+            "personamem_v2_899_420",
+            "personamem_v2_899_421",
+            "personamem_v2_899_422",
+            "personamem_v2_899_423",
+            "personamem_v2_899_424",
+            "personamem_v2_899_425",
+            "personamem_v2_899_426",
+            "personamem_v2_899_427",
+            "personamem_v2_899_428",
+            "personamem_v2_899_429",
+            "personamem_v2_899_430",
+            "personamem_v2_899_431"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_883",
+      "n_turns": 32,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_883_benchmark_text",
+          "n_turns": 32,
+          "turn_ids": [
+            "personamem_v2_883_449",
+            "personamem_v2_883_450",
+            "personamem_v2_883_451",
+            "personamem_v2_883_452",
+            "personamem_v2_883_453",
+            "personamem_v2_883_454",
+            "personamem_v2_883_455",
+            "personamem_v2_883_456",
+            "personamem_v2_883_457",
+            "personamem_v2_883_458",
+            "personamem_v2_883_459",
+            "personamem_v2_883_460",
+            "personamem_v2_883_461",
+            "personamem_v2_883_462",
+            "personamem_v2_883_463",
+            "personamem_v2_883_464",
+            "personamem_v2_883_465",
+            "personamem_v2_883_466",
+            "personamem_v2_883_467",
+            "personamem_v2_883_468",
+            "personamem_v2_883_469",
+            "personamem_v2_883_470",
+            "personamem_v2_883_471",
+            "personamem_v2_883_472",
+            "personamem_v2_883_473",
+            "personamem_v2_883_474",
+            "personamem_v2_883_475",
+            "personamem_v2_883_476",
+            "personamem_v2_883_477",
+            "personamem_v2_883_478",
+            "personamem_v2_883_479",
+            "personamem_v2_883_480"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_761",
+      "n_turns": 29,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_761_benchmark_text",
+          "n_turns": 29,
+          "turn_ids": [
+            "personamem_v2_761_481",
+            "personamem_v2_761_482",
+            "personamem_v2_761_483",
+            "personamem_v2_761_484",
+            "personamem_v2_761_485",
+            "personamem_v2_761_486",
+            "personamem_v2_761_487",
+            "personamem_v2_761_488",
+            "personamem_v2_761_489",
+            "personamem_v2_761_490",
+            "personamem_v2_761_491",
+            "personamem_v2_761_492",
+            "personamem_v2_761_493",
+            "personamem_v2_761_494",
+            "personamem_v2_761_495",
+            "personamem_v2_761_496",
+            "personamem_v2_761_497",
+            "personamem_v2_761_498",
+            "personamem_v2_761_499",
+            "personamem_v2_761_500",
+            "personamem_v2_761_501",
+            "personamem_v2_761_502",
+            "personamem_v2_761_503",
+            "personamem_v2_761_504",
+            "personamem_v2_761_505",
+            "personamem_v2_761_506",
+            "personamem_v2_761_507",
+            "personamem_v2_761_508",
+            "personamem_v2_761_509"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_549",
+      "n_turns": 29,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_549_benchmark_text",
+          "n_turns": 29,
+          "turn_ids": [
+            "personamem_v2_549_526",
+            "personamem_v2_549_527",
+            "personamem_v2_549_528",
+            "personamem_v2_549_529",
+            "personamem_v2_549_530",
+            "personamem_v2_549_531",
+            "personamem_v2_549_532",
+            "personamem_v2_549_533",
+            "personamem_v2_549_534",
+            "personamem_v2_549_535",
+            "personamem_v2_549_536",
+            "personamem_v2_549_537",
+            "personamem_v2_549_538",
+            "personamem_v2_549_539",
+            "personamem_v2_549_540",
+            "personamem_v2_549_541",
+            "personamem_v2_549_542",
+            "personamem_v2_549_543",
+            "personamem_v2_549_544",
+            "personamem_v2_549_545",
+            "personamem_v2_549_546",
+            "personamem_v2_549_547",
+            "personamem_v2_549_548",
+            "personamem_v2_549_549",
+            "personamem_v2_549_550",
+            "personamem_v2_549_551",
+            "personamem_v2_549_552",
+            "personamem_v2_549_553",
+            "personamem_v2_549_554"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_174",
+      "n_turns": 20,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_174_benchmark_text",
+          "n_turns": 20,
+          "turn_ids": [
+            "personamem_v2_174_555",
+            "personamem_v2_174_556",
+            "personamem_v2_174_557",
+            "personamem_v2_174_558",
+            "personamem_v2_174_559",
+            "personamem_v2_174_560",
+            "personamem_v2_174_561",
+            "personamem_v2_174_562",
+            "personamem_v2_174_563",
+            "personamem_v2_174_564",
+            "personamem_v2_174_565",
+            "personamem_v2_174_566",
+            "personamem_v2_174_567",
+            "personamem_v2_174_568",
+            "personamem_v2_174_569",
+            "personamem_v2_174_570",
+            "personamem_v2_174_571",
+            "personamem_v2_174_572",
+            "personamem_v2_174_573",
+            "personamem_v2_174_574"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_371",
+      "n_turns": 24,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_371_benchmark_text",
+          "n_turns": 24,
+          "turn_ids": [
+            "personamem_v2_371_575",
+            "personamem_v2_371_576",
+            "personamem_v2_371_577",
+            "personamem_v2_371_578",
+            "personamem_v2_371_579",
+            "personamem_v2_371_580",
+            "personamem_v2_371_581",
+            "personamem_v2_371_582",
+            "personamem_v2_371_583",
+            "personamem_v2_371_584",
+            "personamem_v2_371_585",
+            "personamem_v2_371_586",
+            "personamem_v2_371_587",
+            "personamem_v2_371_588",
+            "personamem_v2_371_589",
+            "personamem_v2_371_590",
+            "personamem_v2_371_591",
+            "personamem_v2_371_592",
+            "personamem_v2_371_593",
+            "personamem_v2_371_594",
+            "personamem_v2_371_595",
+            "personamem_v2_371_596",
+            "personamem_v2_371_597",
+            "personamem_v2_371_598"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_527",
+      "n_turns": 22,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_527_benchmark_text",
+          "n_turns": 22,
+          "turn_ids": [
+            "personamem_v2_527_599",
+            "personamem_v2_527_600",
+            "personamem_v2_527_601",
+            "personamem_v2_527_602",
+            "personamem_v2_527_603",
+            "personamem_v2_527_604",
+            "personamem_v2_527_605",
+            "personamem_v2_527_606",
+            "personamem_v2_527_607",
+            "personamem_v2_527_608",
+            "personamem_v2_527_609",
+            "personamem_v2_527_610",
+            "personamem_v2_527_611",
+            "personamem_v2_527_612",
+            "personamem_v2_527_613",
+            "personamem_v2_527_614",
+            "personamem_v2_527_615",
+            "personamem_v2_527_616",
+            "personamem_v2_527_617",
+            "personamem_v2_527_618",
+            "personamem_v2_527_619",
+            "personamem_v2_527_620"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_210",
+      "n_turns": 28,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_210_benchmark_text",
+          "n_turns": 28,
+          "turn_ids": [
+            "personamem_v2_210_621",
+            "personamem_v2_210_622",
+            "personamem_v2_210_623",
+            "personamem_v2_210_624",
+            "personamem_v2_210_625",
+            "personamem_v2_210_626",
+            "personamem_v2_210_627",
+            "personamem_v2_210_628",
+            "personamem_v2_210_629",
+            "personamem_v2_210_630",
+            "personamem_v2_210_631",
+            "personamem_v2_210_632",
+            "personamem_v2_210_633",
+            "personamem_v2_210_634",
+            "personamem_v2_210_635",
+            "personamem_v2_210_636",
+            "personamem_v2_210_637",
+            "personamem_v2_210_638",
+            "personamem_v2_210_639",
+            "personamem_v2_210_640",
+            "personamem_v2_210_641",
+            "personamem_v2_210_642",
+            "personamem_v2_210_643",
+            "personamem_v2_210_644",
+            "personamem_v2_210_645",
+            "personamem_v2_210_646",
+            "personamem_v2_210_647",
+            "personamem_v2_210_648"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_235",
+      "n_turns": 28,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_235_benchmark_text",
+          "n_turns": 28,
+          "turn_ids": [
+            "personamem_v2_235_649",
+            "personamem_v2_235_650",
+            "personamem_v2_235_651",
+            "personamem_v2_235_652",
+            "personamem_v2_235_653",
+            "personamem_v2_235_654",
+            "personamem_v2_235_655",
+            "personamem_v2_235_656",
+            "personamem_v2_235_657",
+            "personamem_v2_235_658",
+            "personamem_v2_235_659",
+            "personamem_v2_235_660",
+            "personamem_v2_235_661",
+            "personamem_v2_235_662",
+            "personamem_v2_235_663",
+            "personamem_v2_235_664",
+            "personamem_v2_235_665",
+            "personamem_v2_235_666",
+            "personamem_v2_235_667",
+            "personamem_v2_235_668",
+            "personamem_v2_235_669",
+            "personamem_v2_235_670",
+            "personamem_v2_235_671",
+            "personamem_v2_235_672",
+            "personamem_v2_235_673",
+            "personamem_v2_235_674",
+            "personamem_v2_235_675",
+            "personamem_v2_235_676"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_101",
+      "n_turns": 26,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_101_benchmark_text",
+          "n_turns": 26,
+          "turn_ids": [
+            "personamem_v2_101_677",
+            "personamem_v2_101_678",
+            "personamem_v2_101_679",
+            "personamem_v2_101_680",
+            "personamem_v2_101_681",
+            "personamem_v2_101_682",
+            "personamem_v2_101_683",
+            "personamem_v2_101_684",
+            "personamem_v2_101_685",
+            "personamem_v2_101_686",
+            "personamem_v2_101_687",
+            "personamem_v2_101_688",
+            "personamem_v2_101_689",
+            "personamem_v2_101_690",
+            "personamem_v2_101_691",
+            "personamem_v2_101_692",
+            "personamem_v2_101_693",
+            "personamem_v2_101_694",
+            "personamem_v2_101_695",
+            "personamem_v2_101_696",
+            "personamem_v2_101_697",
+            "personamem_v2_101_698",
+            "personamem_v2_101_699",
+            "personamem_v2_101_700",
+            "personamem_v2_101_701",
+            "personamem_v2_101_702"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_986",
+      "n_turns": 23,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_986_benchmark_text",
+          "n_turns": 23,
+          "turn_ids": [
+            "personamem_v2_986_703",
+            "personamem_v2_986_704",
+            "personamem_v2_986_705",
+            "personamem_v2_986_706",
+            "personamem_v2_986_707",
+            "personamem_v2_986_708",
+            "personamem_v2_986_709",
+            "personamem_v2_986_710",
+            "personamem_v2_986_711",
+            "personamem_v2_986_712",
+            "personamem_v2_986_713",
+            "personamem_v2_986_714",
+            "personamem_v2_986_715",
+            "personamem_v2_986_716",
+            "personamem_v2_986_717",
+            "personamem_v2_986_718",
+            "personamem_v2_986_719",
+            "personamem_v2_986_720",
+            "personamem_v2_986_721",
+            "personamem_v2_986_722",
+            "personamem_v2_986_723",
+            "personamem_v2_986_724",
+            "personamem_v2_986_725"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_947",
+      "n_turns": 32,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_947_benchmark_text",
+          "n_turns": 32,
+          "turn_ids": [
+            "personamem_v2_947_745",
+            "personamem_v2_947_746",
+            "personamem_v2_947_747",
+            "personamem_v2_947_748",
+            "personamem_v2_947_749",
+            "personamem_v2_947_750",
+            "personamem_v2_947_751",
+            "personamem_v2_947_752",
+            "personamem_v2_947_753",
+            "personamem_v2_947_754",
+            "personamem_v2_947_755",
+            "personamem_v2_947_756",
+            "personamem_v2_947_757",
+            "personamem_v2_947_758",
+            "personamem_v2_947_759",
+            "personamem_v2_947_760",
+            "personamem_v2_947_761",
+            "personamem_v2_947_762",
+            "personamem_v2_947_763",
+            "personamem_v2_947_764",
+            "personamem_v2_947_765",
+            "personamem_v2_947_766",
+            "personamem_v2_947_767",
+            "personamem_v2_947_768",
+            "personamem_v2_947_769",
+            "personamem_v2_947_770",
+            "personamem_v2_947_771",
+            "personamem_v2_947_772",
+            "personamem_v2_947_773",
+            "personamem_v2_947_774",
+            "personamem_v2_947_775",
+            "personamem_v2_947_776"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_346",
+      "n_turns": 25,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_346_benchmark_text",
+          "n_turns": 25,
+          "turn_ids": [
+            "personamem_v2_346_777",
+            "personamem_v2_346_778",
+            "personamem_v2_346_779",
+            "personamem_v2_346_780",
+            "personamem_v2_346_781",
+            "personamem_v2_346_782",
+            "personamem_v2_346_783",
+            "personamem_v2_346_784",
+            "personamem_v2_346_785",
+            "personamem_v2_346_786",
+            "personamem_v2_346_787",
+            "personamem_v2_346_788",
+            "personamem_v2_346_789",
+            "personamem_v2_346_790",
+            "personamem_v2_346_791",
+            "personamem_v2_346_792",
+            "personamem_v2_346_793",
+            "personamem_v2_346_794",
+            "personamem_v2_346_795",
+            "personamem_v2_346_796",
+            "personamem_v2_346_797",
+            "personamem_v2_346_798",
+            "personamem_v2_346_799",
+            "personamem_v2_346_800",
+            "personamem_v2_346_801"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_139",
+      "n_turns": 28,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_139_benchmark_text",
+          "n_turns": 28,
+          "turn_ids": [
+            "personamem_v2_139_802",
+            "personamem_v2_139_803",
+            "personamem_v2_139_804",
+            "personamem_v2_139_805",
+            "personamem_v2_139_806",
+            "personamem_v2_139_807",
+            "personamem_v2_139_808",
+            "personamem_v2_139_809",
+            "personamem_v2_139_810",
+            "personamem_v2_139_811",
+            "personamem_v2_139_812",
+            "personamem_v2_139_813",
+            "personamem_v2_139_814",
+            "personamem_v2_139_815",
+            "personamem_v2_139_816",
+            "personamem_v2_139_817",
+            "personamem_v2_139_818",
+            "personamem_v2_139_819",
+            "personamem_v2_139_820",
+            "personamem_v2_139_821",
+            "personamem_v2_139_822",
+            "personamem_v2_139_823",
+            "personamem_v2_139_824",
+            "personamem_v2_139_825",
+            "personamem_v2_139_826",
+            "personamem_v2_139_827",
+            "personamem_v2_139_828",
+            "personamem_v2_139_829"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_499",
+      "n_turns": 22,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_499_benchmark_text",
+          "n_turns": 22,
+          "turn_ids": [
+            "personamem_v2_499_849",
+            "personamem_v2_499_850",
+            "personamem_v2_499_851",
+            "personamem_v2_499_852",
+            "personamem_v2_499_853",
+            "personamem_v2_499_854",
+            "personamem_v2_499_855",
+            "personamem_v2_499_856",
+            "personamem_v2_499_857",
+            "personamem_v2_499_858",
+            "personamem_v2_499_859",
+            "personamem_v2_499_860",
+            "personamem_v2_499_861",
+            "personamem_v2_499_862",
+            "personamem_v2_499_863",
+            "personamem_v2_499_864",
+            "personamem_v2_499_865",
+            "personamem_v2_499_866",
+            "personamem_v2_499_867",
+            "personamem_v2_499_868",
+            "personamem_v2_499_869",
+            "personamem_v2_499_870"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_370",
+      "n_turns": 22,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_370_benchmark_text",
+          "n_turns": 22,
+          "turn_ids": [
+            "personamem_v2_370_871",
+            "personamem_v2_370_872",
+            "personamem_v2_370_873",
+            "personamem_v2_370_874",
+            "personamem_v2_370_875",
+            "personamem_v2_370_876",
+            "personamem_v2_370_877",
+            "personamem_v2_370_878",
+            "personamem_v2_370_879",
+            "personamem_v2_370_880",
+            "personamem_v2_370_881",
+            "personamem_v2_370_882",
+            "personamem_v2_370_883",
+            "personamem_v2_370_884",
+            "personamem_v2_370_885",
+            "personamem_v2_370_886",
+            "personamem_v2_370_887",
+            "personamem_v2_370_888",
+            "personamem_v2_370_889",
+            "personamem_v2_370_890",
+            "personamem_v2_370_891",
+            "personamem_v2_370_892"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_198",
+      "n_turns": 31,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_198_benchmark_text",
+          "n_turns": 31,
+          "turn_ids": [
+            "personamem_v2_198_893",
+            "personamem_v2_198_894",
+            "personamem_v2_198_895",
+            "personamem_v2_198_896",
+            "personamem_v2_198_897",
+            "personamem_v2_198_898",
+            "personamem_v2_198_899",
+            "personamem_v2_198_900",
+            "personamem_v2_198_901",
+            "personamem_v2_198_902",
+            "personamem_v2_198_903",
+            "personamem_v2_198_904",
+            "personamem_v2_198_905",
+            "personamem_v2_198_906",
+            "personamem_v2_198_907",
+            "personamem_v2_198_908",
+            "personamem_v2_198_909",
+            "personamem_v2_198_910",
+            "personamem_v2_198_911",
+            "personamem_v2_198_912",
+            "personamem_v2_198_913",
+            "personamem_v2_198_914",
+            "personamem_v2_198_915",
+            "personamem_v2_198_916",
+            "personamem_v2_198_917",
+            "personamem_v2_198_918",
+            "personamem_v2_198_919",
+            "personamem_v2_198_920",
+            "personamem_v2_198_921",
+            "personamem_v2_198_922",
+            "personamem_v2_198_923"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_687",
+      "n_turns": 22,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_687_benchmark_text",
+          "n_turns": 22,
+          "turn_ids": [
+            "personamem_v2_687_924",
+            "personamem_v2_687_925",
+            "personamem_v2_687_926",
+            "personamem_v2_687_927",
+            "personamem_v2_687_928",
+            "personamem_v2_687_929",
+            "personamem_v2_687_930",
+            "personamem_v2_687_931",
+            "personamem_v2_687_932",
+            "personamem_v2_687_933",
+            "personamem_v2_687_934",
+            "personamem_v2_687_935",
+            "personamem_v2_687_936",
+            "personamem_v2_687_937",
+            "personamem_v2_687_938",
+            "personamem_v2_687_939",
+            "personamem_v2_687_940",
+            "personamem_v2_687_941",
+            "personamem_v2_687_942",
+            "personamem_v2_687_943",
+            "personamem_v2_687_944",
+            "personamem_v2_687_945"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_584",
+      "n_turns": 23,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_584_benchmark_text",
+          "n_turns": 23,
+          "turn_ids": [
+            "personamem_v2_584_946",
+            "personamem_v2_584_947",
+            "personamem_v2_584_948",
+            "personamem_v2_584_949",
+            "personamem_v2_584_950",
+            "personamem_v2_584_951",
+            "personamem_v2_584_952",
+            "personamem_v2_584_953",
+            "personamem_v2_584_954",
+            "personamem_v2_584_955",
+            "personamem_v2_584_956",
+            "personamem_v2_584_957",
+            "personamem_v2_584_958",
+            "personamem_v2_584_959",
+            "personamem_v2_584_960",
+            "personamem_v2_584_961",
+            "personamem_v2_584_962",
+            "personamem_v2_584_963",
+            "personamem_v2_584_964",
+            "personamem_v2_584_965",
+            "personamem_v2_584_966",
+            "personamem_v2_584_967",
+            "personamem_v2_584_968"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_901",
+      "n_turns": 37,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_901_benchmark_text",
+          "n_turns": 37,
+          "turn_ids": [
+            "personamem_v2_901_969",
+            "personamem_v2_901_970",
+            "personamem_v2_901_971",
+            "personamem_v2_901_972",
+            "personamem_v2_901_973",
+            "personamem_v2_901_974",
+            "personamem_v2_901_975",
+            "personamem_v2_901_976",
+            "personamem_v2_901_977",
+            "personamem_v2_901_978",
+            "personamem_v2_901_979",
+            "personamem_v2_901_980",
+            "personamem_v2_901_981",
+            "personamem_v2_901_982",
+            "personamem_v2_901_983",
+            "personamem_v2_901_984",
+            "personamem_v2_901_985",
+            "personamem_v2_901_986",
+            "personamem_v2_901_987",
+            "personamem_v2_901_988",
+            "personamem_v2_901_989",
+            "personamem_v2_901_990",
+            "personamem_v2_901_991",
+            "personamem_v2_901_992",
+            "personamem_v2_901_993",
+            "personamem_v2_901_994",
+            "personamem_v2_901_995",
+            "personamem_v2_901_996",
+            "personamem_v2_901_997",
+            "personamem_v2_901_998",
+            "personamem_v2_901_999",
+            "personamem_v2_901_1000",
+            "personamem_v2_901_1001",
+            "personamem_v2_901_1002",
+            "personamem_v2_901_1003",
+            "personamem_v2_901_1004",
+            "personamem_v2_901_1005"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_59",
+      "n_turns": 29,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_59_benchmark_text",
+          "n_turns": 29,
+          "turn_ids": [
+            "personamem_v2_59_1006",
+            "personamem_v2_59_1007",
+            "personamem_v2_59_1008",
+            "personamem_v2_59_1009",
+            "personamem_v2_59_1010",
+            "personamem_v2_59_1011",
+            "personamem_v2_59_1012",
+            "personamem_v2_59_1013",
+            "personamem_v2_59_1014",
+            "personamem_v2_59_1015",
+            "personamem_v2_59_1016",
+            "personamem_v2_59_1017",
+            "personamem_v2_59_1018",
+            "personamem_v2_59_1019",
+            "personamem_v2_59_1020",
+            "personamem_v2_59_1021",
+            "personamem_v2_59_1022",
+            "personamem_v2_59_1023",
+            "personamem_v2_59_1024",
+            "personamem_v2_59_1025",
+            "personamem_v2_59_1026",
+            "personamem_v2_59_1027",
+            "personamem_v2_59_1028",
+            "personamem_v2_59_1029",
+            "personamem_v2_59_1030",
+            "personamem_v2_59_1031",
+            "personamem_v2_59_1032",
+            "personamem_v2_59_1033",
+            "personamem_v2_59_1034"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_96",
+      "n_turns": 32,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_96_benchmark_text",
+          "n_turns": 32,
+          "turn_ids": [
+            "personamem_v2_96_1049",
+            "personamem_v2_96_1050",
+            "personamem_v2_96_1051",
+            "personamem_v2_96_1052",
+            "personamem_v2_96_1053",
+            "personamem_v2_96_1054",
+            "personamem_v2_96_1055",
+            "personamem_v2_96_1056",
+            "personamem_v2_96_1057",
+            "personamem_v2_96_1058",
+            "personamem_v2_96_1059",
+            "personamem_v2_96_1060",
+            "personamem_v2_96_1061",
+            "personamem_v2_96_1062",
+            "personamem_v2_96_1063",
+            "personamem_v2_96_1064",
+            "personamem_v2_96_1065",
+            "personamem_v2_96_1066",
+            "personamem_v2_96_1067",
+            "personamem_v2_96_1068",
+            "personamem_v2_96_1069",
+            "personamem_v2_96_1070",
+            "personamem_v2_96_1071",
+            "personamem_v2_96_1072",
+            "personamem_v2_96_1073",
+            "personamem_v2_96_1074",
+            "personamem_v2_96_1075",
+            "personamem_v2_96_1076",
+            "personamem_v2_96_1077",
+            "personamem_v2_96_1078",
+            "personamem_v2_96_1079",
+            "personamem_v2_96_1080"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_974",
+      "n_turns": 20,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_974_benchmark_text",
+          "n_turns": 20,
+          "turn_ids": [
+            "personamem_v2_974_1100",
+            "personamem_v2_974_1101",
+            "personamem_v2_974_1102",
+            "personamem_v2_974_1103",
+            "personamem_v2_974_1104",
+            "personamem_v2_974_1105",
+            "personamem_v2_974_1106",
+            "personamem_v2_974_1107",
+            "personamem_v2_974_1108",
+            "personamem_v2_974_1109",
+            "personamem_v2_974_1110",
+            "personamem_v2_974_1111",
+            "personamem_v2_974_1112",
+            "personamem_v2_974_1113",
+            "personamem_v2_974_1114",
+            "personamem_v2_974_1115",
+            "personamem_v2_974_1116",
+            "personamem_v2_974_1117",
+            "personamem_v2_974_1118",
+            "personamem_v2_974_1119"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_924",
+      "n_turns": 29,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_924_benchmark_text",
+          "n_turns": 29,
+          "turn_ids": [
+            "personamem_v2_924_1152",
+            "personamem_v2_924_1153",
+            "personamem_v2_924_1154",
+            "personamem_v2_924_1155",
+            "personamem_v2_924_1156",
+            "personamem_v2_924_1157",
+            "personamem_v2_924_1158",
+            "personamem_v2_924_1159",
+            "personamem_v2_924_1160",
+            "personamem_v2_924_1161",
+            "personamem_v2_924_1162",
+            "personamem_v2_924_1163",
+            "personamem_v2_924_1164",
+            "personamem_v2_924_1165",
+            "personamem_v2_924_1166",
+            "personamem_v2_924_1167",
+            "personamem_v2_924_1168",
+            "personamem_v2_924_1169",
+            "personamem_v2_924_1170",
+            "personamem_v2_924_1171",
+            "personamem_v2_924_1172",
+            "personamem_v2_924_1173",
+            "personamem_v2_924_1174",
+            "personamem_v2_924_1175",
+            "personamem_v2_924_1176",
+            "personamem_v2_924_1177",
+            "personamem_v2_924_1178",
+            "personamem_v2_924_1179",
+            "personamem_v2_924_1180"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_601",
+      "n_turns": 30,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_601_benchmark_text",
+          "n_turns": 30,
+          "turn_ids": [
+            "personamem_v2_601_1181",
+            "personamem_v2_601_1182",
+            "personamem_v2_601_1183",
+            "personamem_v2_601_1184",
+            "personamem_v2_601_1185",
+            "personamem_v2_601_1186",
+            "personamem_v2_601_1187",
+            "personamem_v2_601_1188",
+            "personamem_v2_601_1189",
+            "personamem_v2_601_1190",
+            "personamem_v2_601_1191",
+            "personamem_v2_601_1192",
+            "personamem_v2_601_1193",
+            "personamem_v2_601_1194",
+            "personamem_v2_601_1195",
+            "personamem_v2_601_1196",
+            "personamem_v2_601_1197",
+            "personamem_v2_601_1198",
+            "personamem_v2_601_1199",
+            "personamem_v2_601_1200",
+            "personamem_v2_601_1201",
+            "personamem_v2_601_1202",
+            "personamem_v2_601_1203",
+            "personamem_v2_601_1204",
+            "personamem_v2_601_1205",
+            "personamem_v2_601_1206",
+            "personamem_v2_601_1207",
+            "personamem_v2_601_1208",
+            "personamem_v2_601_1209",
+            "personamem_v2_601_1210"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_439",
+      "n_turns": 35,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_439_benchmark_text",
+          "n_turns": 35,
+          "turn_ids": [
+            "personamem_v2_439_1211",
+            "personamem_v2_439_1212",
+            "personamem_v2_439_1213",
+            "personamem_v2_439_1214",
+            "personamem_v2_439_1215",
+            "personamem_v2_439_1216",
+            "personamem_v2_439_1217",
+            "personamem_v2_439_1218",
+            "personamem_v2_439_1219",
+            "personamem_v2_439_1220",
+            "personamem_v2_439_1221",
+            "personamem_v2_439_1222",
+            "personamem_v2_439_1223",
+            "personamem_v2_439_1224",
+            "personamem_v2_439_1225",
+            "personamem_v2_439_1226",
+            "personamem_v2_439_1227",
+            "personamem_v2_439_1228",
+            "personamem_v2_439_1229",
+            "personamem_v2_439_1230",
+            "personamem_v2_439_1231",
+            "personamem_v2_439_1232",
+            "personamem_v2_439_1233",
+            "personamem_v2_439_1234",
+            "personamem_v2_439_1235",
+            "personamem_v2_439_1236",
+            "personamem_v2_439_1237",
+            "personamem_v2_439_1238",
+            "personamem_v2_439_1239",
+            "personamem_v2_439_1240",
+            "personamem_v2_439_1241",
+            "personamem_v2_439_1242",
+            "personamem_v2_439_1243",
+            "personamem_v2_439_1244",
+            "personamem_v2_439_1245"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_837",
+      "n_turns": 25,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_837_benchmark_text",
+          "n_turns": 25,
+          "turn_ids": [
+            "personamem_v2_837_1246",
+            "personamem_v2_837_1247",
+            "personamem_v2_837_1248",
+            "personamem_v2_837_1249",
+            "personamem_v2_837_1250",
+            "personamem_v2_837_1251",
+            "personamem_v2_837_1252",
+            "personamem_v2_837_1253",
+            "personamem_v2_837_1254",
+            "personamem_v2_837_1255",
+            "personamem_v2_837_1256",
+            "personamem_v2_837_1257",
+            "personamem_v2_837_1258",
+            "personamem_v2_837_1259",
+            "personamem_v2_837_1260",
+            "personamem_v2_837_1261",
+            "personamem_v2_837_1262",
+            "personamem_v2_837_1263",
+            "personamem_v2_837_1264",
+            "personamem_v2_837_1265",
+            "personamem_v2_837_1266",
+            "personamem_v2_837_1267",
+            "personamem_v2_837_1268",
+            "personamem_v2_837_1269",
+            "personamem_v2_837_1270"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_570",
+      "n_turns": 24,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_570_benchmark_text",
+          "n_turns": 24,
+          "turn_ids": [
+            "personamem_v2_570_1271",
+            "personamem_v2_570_1272",
+            "personamem_v2_570_1273",
+            "personamem_v2_570_1274",
+            "personamem_v2_570_1275",
+            "personamem_v2_570_1276",
+            "personamem_v2_570_1277",
+            "personamem_v2_570_1278",
+            "personamem_v2_570_1279",
+            "personamem_v2_570_1280",
+            "personamem_v2_570_1281",
+            "personamem_v2_570_1282",
+            "personamem_v2_570_1283",
+            "personamem_v2_570_1284",
+            "personamem_v2_570_1285",
+            "personamem_v2_570_1286",
+            "personamem_v2_570_1287",
+            "personamem_v2_570_1288",
+            "personamem_v2_570_1289",
+            "personamem_v2_570_1290",
+            "personamem_v2_570_1291",
+            "personamem_v2_570_1292",
+            "personamem_v2_570_1293",
+            "personamem_v2_570_1294"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_879",
+      "n_turns": 20,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_879_benchmark_text",
+          "n_turns": 20,
+          "turn_ids": [
+            "personamem_v2_879_1295",
+            "personamem_v2_879_1296",
+            "personamem_v2_879_1297",
+            "personamem_v2_879_1298",
+            "personamem_v2_879_1299",
+            "personamem_v2_879_1300",
+            "personamem_v2_879_1301",
+            "personamem_v2_879_1302",
+            "personamem_v2_879_1303",
+            "personamem_v2_879_1304",
+            "personamem_v2_879_1305",
+            "personamem_v2_879_1306",
+            "personamem_v2_879_1307",
+            "personamem_v2_879_1308",
+            "personamem_v2_879_1309",
+            "personamem_v2_879_1310",
+            "personamem_v2_879_1311",
+            "personamem_v2_879_1312",
+            "personamem_v2_879_1313",
+            "personamem_v2_879_1314"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_578",
+      "n_turns": 23,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_578_benchmark_text",
+          "n_turns": 23,
+          "turn_ids": [
+            "personamem_v2_578_1332",
+            "personamem_v2_578_1333",
+            "personamem_v2_578_1334",
+            "personamem_v2_578_1335",
+            "personamem_v2_578_1336",
+            "personamem_v2_578_1337",
+            "personamem_v2_578_1338",
+            "personamem_v2_578_1339",
+            "personamem_v2_578_1340",
+            "personamem_v2_578_1341",
+            "personamem_v2_578_1342",
+            "personamem_v2_578_1343",
+            "personamem_v2_578_1344",
+            "personamem_v2_578_1345",
+            "personamem_v2_578_1346",
+            "personamem_v2_578_1347",
+            "personamem_v2_578_1348",
+            "personamem_v2_578_1349",
+            "personamem_v2_578_1350",
+            "personamem_v2_578_1351",
+            "personamem_v2_578_1352",
+            "personamem_v2_578_1353",
+            "personamem_v2_578_1354"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_23",
+      "n_turns": 29,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_23_benchmark_text",
+          "n_turns": 29,
+          "turn_ids": [
+            "personamem_v2_23_1355",
+            "personamem_v2_23_1356",
+            "personamem_v2_23_1357",
+            "personamem_v2_23_1358",
+            "personamem_v2_23_1359",
+            "personamem_v2_23_1360",
+            "personamem_v2_23_1361",
+            "personamem_v2_23_1362",
+            "personamem_v2_23_1363",
+            "personamem_v2_23_1364",
+            "personamem_v2_23_1365",
+            "personamem_v2_23_1366",
+            "personamem_v2_23_1367",
+            "personamem_v2_23_1368",
+            "personamem_v2_23_1369",
+            "personamem_v2_23_1370",
+            "personamem_v2_23_1371",
+            "personamem_v2_23_1372",
+            "personamem_v2_23_1373",
+            "personamem_v2_23_1374",
+            "personamem_v2_23_1375",
+            "personamem_v2_23_1376",
+            "personamem_v2_23_1377",
+            "personamem_v2_23_1378",
+            "personamem_v2_23_1379",
+            "personamem_v2_23_1380",
+            "personamem_v2_23_1381",
+            "personamem_v2_23_1382",
+            "personamem_v2_23_1383"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_30",
+      "n_turns": 26,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_30_benchmark_text",
+          "n_turns": 26,
+          "turn_ids": [
+            "personamem_v2_30_1384",
+            "personamem_v2_30_1385",
+            "personamem_v2_30_1386",
+            "personamem_v2_30_1387",
+            "personamem_v2_30_1388",
+            "personamem_v2_30_1389",
+            "personamem_v2_30_1390",
+            "personamem_v2_30_1391",
+            "personamem_v2_30_1392",
+            "personamem_v2_30_1393",
+            "personamem_v2_30_1394",
+            "personamem_v2_30_1395",
+            "personamem_v2_30_1396",
+            "personamem_v2_30_1397",
+            "personamem_v2_30_1398",
+            "personamem_v2_30_1399",
+            "personamem_v2_30_1400",
+            "personamem_v2_30_1401",
+            "personamem_v2_30_1402",
+            "personamem_v2_30_1403",
+            "personamem_v2_30_1404",
+            "personamem_v2_30_1405",
+            "personamem_v2_30_1406",
+            "personamem_v2_30_1407",
+            "personamem_v2_30_1408",
+            "personamem_v2_30_1409"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_617",
+      "n_turns": 22,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_617_benchmark_text",
+          "n_turns": 22,
+          "turn_ids": [
+            "personamem_v2_617_1410",
+            "personamem_v2_617_1411",
+            "personamem_v2_617_1412",
+            "personamem_v2_617_1413",
+            "personamem_v2_617_1414",
+            "personamem_v2_617_1415",
+            "personamem_v2_617_1416",
+            "personamem_v2_617_1417",
+            "personamem_v2_617_1418",
+            "personamem_v2_617_1419",
+            "personamem_v2_617_1420",
+            "personamem_v2_617_1421",
+            "personamem_v2_617_1422",
+            "personamem_v2_617_1423",
+            "personamem_v2_617_1424",
+            "personamem_v2_617_1425",
+            "personamem_v2_617_1426",
+            "personamem_v2_617_1427",
+            "personamem_v2_617_1428",
+            "personamem_v2_617_1429",
+            "personamem_v2_617_1430",
+            "personamem_v2_617_1431"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_10",
+      "n_turns": 31,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_10_benchmark_text",
+          "n_turns": 31,
+          "turn_ids": [
+            "personamem_v2_10_1432",
+            "personamem_v2_10_1433",
+            "personamem_v2_10_1434",
+            "personamem_v2_10_1435",
+            "personamem_v2_10_1436",
+            "personamem_v2_10_1437",
+            "personamem_v2_10_1438",
+            "personamem_v2_10_1439",
+            "personamem_v2_10_1440",
+            "personamem_v2_10_1441",
+            "personamem_v2_10_1442",
+            "personamem_v2_10_1443",
+            "personamem_v2_10_1444",
+            "personamem_v2_10_1445",
+            "personamem_v2_10_1446",
+            "personamem_v2_10_1447",
+            "personamem_v2_10_1448",
+            "personamem_v2_10_1449",
+            "personamem_v2_10_1450",
+            "personamem_v2_10_1451",
+            "personamem_v2_10_1452",
+            "personamem_v2_10_1453",
+            "personamem_v2_10_1454",
+            "personamem_v2_10_1455",
+            "personamem_v2_10_1456",
+            "personamem_v2_10_1457",
+            "personamem_v2_10_1458",
+            "personamem_v2_10_1459",
+            "personamem_v2_10_1460",
+            "personamem_v2_10_1461",
+            "personamem_v2_10_1462"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "personamem_v2_221",
+      "n_turns": 25,
+      "n_sessions": 1,
+      "sessions": [
+        {
+          "conversation_id": "personamem_v2_221_benchmark_text",
+          "n_turns": 25,
+          "turn_ids": [
+            "personamem_v2_221_1463",
+            "personamem_v2_221_1464",
+            "personamem_v2_221_1465",
+            "personamem_v2_221_1466",
+            "personamem_v2_221_1467",
+            "personamem_v2_221_1468",
+            "personamem_v2_221_1469",
+            "personamem_v2_221_1470",
+            "personamem_v2_221_1471",
+            "personamem_v2_221_1472",
+            "personamem_v2_221_1473",
+            "personamem_v2_221_1474",
+            "personamem_v2_221_1475",
+            "personamem_v2_221_1476",
+            "personamem_v2_221_1477",
+            "personamem_v2_221_1478",
+            "personamem_v2_221_1479",
+            "personamem_v2_221_1480",
+            "personamem_v2_221_1481",
+            "personamem_v2_221_1482",
+            "personamem_v2_221_1483",
+            "personamem_v2_221_1484",
+            "personamem_v2_221_1485",
+            "personamem_v2_221_1486",
+            "personamem_v2_221_1487"
+          ]
+        }
+      ]
+    }
+  ]
+}
